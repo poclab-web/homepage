@@ -122,3 +122,4 @@ published: true
 
 ## 研究費
 - 抗酸化性を示す食品成分の解明と網羅的予測([KAKEN 24K08785](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24K08785/))
+- 次世代鉄キレート剤の探索（東レエンジニアリング株式会社「[TRENG Support 2026](https://www.toray-eng.co.jp/news/2026/20261015.html)」）
