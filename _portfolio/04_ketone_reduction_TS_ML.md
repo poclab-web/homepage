@@ -16,7 +16,7 @@ published: true
 
 ## メンバー
 - [坂口 大門]({{ site.baseurl }}/members/sakaguchi-daimon/)
-- 一澤 要守
+- [一澤 要守]({{ site.baseurl }}/members/ichizawa-kaname/)
 - 板倉 茉由
 - 尾石 智紀
 - 西 晃介

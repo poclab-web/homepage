@@ -15,7 +15,7 @@ author_profile: true
 | D3 | [sakaguchi daimon]({{ site.baseurl }}/members/sakaguchi-daimon/)|[DC2](https://www.jsps.go.jp/j-pd/pd_saiyoichiran.html)|  
 | D3| matsumoto yuuto |[YNU-SPRING](https://ope.ynu.ac.jp/learning_plus/doctor_support.html)|
 | D1 | nishii takafumi|[YNU-BOOST](https://ope.ynu.ac.jp/learning_plus/doctor_support.html)|
-| M2 | ichizawa kaname ||
+| M2 | [ichizawa kaname]({{ site.baseurl }}/members/ichizawa-kaname/) ||
 | M2 | koide yuya ||
 | M2 | takahata fuka ||
 | M2 | tada chihiro ||
