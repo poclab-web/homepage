@@ -1,7 +1,7 @@
 ---
-title: "ケトン反応選択性の解析と予測"
-description: "実験・計算化学・機械学習を組み合わせ、ケトン反応の選択性予測と決定要因の解析を進めています。"
-excerpt: "実験・計算化学・機械学習を組み合わせ、ケトン反応の選択性予測と決定要因の解析を進めています。<br/>
+title: "反応選択性の解析と予測"
+description: "実験・計算化学・機械学習を組み合わせ、反応の選択性予測と決定要因の解析をしています。​"
+excerpt: "実験・計算化学・機械学習を組み合わせ、反応の選択性予測と決定要因の解析をしています。​<br/>
 <img src='../images/portfolio/QSSR_image.png' width='500' height='300'>"
 collection: portfolio
 published: true
@@ -19,6 +19,7 @@ published: true
 - 一澤 要守
 - 板倉 茉由
 - 尾石 智紀
+- 西 晃介
 
 ## 研究の流れ
 
