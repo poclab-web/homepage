@@ -1,7 +1,7 @@
 ---
 title: "機械学習×計算化学による機能性材料探索"
 excerpt: "計算化学(DFT, MD)と機械学習の融合による新規機能性材料の設計・予測・最適化<br/>
-<img src='../images/portfolio/02/(title).png' width='500' height='300'>"
+<img src='../images/portfolio/02/MQM-information.png' width='500' height='300'>"
 collection: portfolio
 published: true
 ---
@@ -62,7 +62,7 @@ homepage/_scss/private/_02.scss
 
 (内容)
 
-![]({{ site.baseurl }}//images/portfolio/02/(title).png)
+![]({{ site.baseurl }}//images/portfolio/02/takahata.png)
 
 ### 扱っている手法
 （手法１） / （手法２） / （必要に応じて手法nまで増やしてください）
@@ -80,7 +80,7 @@ homepage/_scss/private/_02.scss
 
 (内容)
 
-![]({{ site.baseurl }}//images/portfolio/02/(title).png)
+![]({{ site.baseurl }}//images/portfolio/02/GA.png)
 
 ### 扱っている手法
 （手法１） / （手法２） / （必要に応じて手法nまで増やしてください）
@@ -125,7 +125,7 @@ MD計算 / DFT計算 / ガウス過程回帰モデル / SHAP解析
 <details markdown="1" class="publication-details">
 <summary>過去の学会発表</summary>
 
-<!--卒業生の学会発表はここに追加していく。古いものが上、新しいものが下です。-->
+<!--卒業生の学会発表はここに追加していく。古いものが上、新しいものが下です。チームメンバーでもAWPC関係ないものは載せなくてOK-->
 
 - 高橋 拓志、檜森 俊一、池尻 雄治郎、五東 弘昭, 新規重合禁止分子の設計に向けた1,4-ナフトキノンの重合禁止機構の解析, 第8回CSJ化学フェスタ (P7-055)
 - 瀬戸遼太郎、佐藤有理紗、井内啓太、檜森俊一、五東弘昭, アントラセン誘導体の光分解機構の解明, 第8回CSJ化学フェスタ (P7-054)
