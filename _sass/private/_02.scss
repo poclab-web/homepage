@@ -1,0 +1,47 @@
+
+// この.scssファイルは、02_machine-learning-quantum-chemistry.mdで使用されているものです。
+
+
+/* ========================================
+   Publication Details
+======================================== */
+
+/* 共通設定 */
+// 展開ボタン周りの設定をしている箇所です。
+.publication-details {
+    margin: 15px 0;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: 1px solid rgba(128, 128, 128, 0.25);
+    transition: background-color 0.2s ease;
+}
+
+/* ライトモード */
+html:not([data-theme="dark"]) .publication-details {
+    background-color: #dedede;
+    color: #333333;
+}
+
+/* ダークモード */
+html[data-theme="dark"] .publication-details {
+    background-color: #6c6c6c;
+    color: #eeeeee;
+}
+
+/* 見出し */
+.publication-details summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 4px;
+}
+
+/* 展開時 */
+.publication-details[open] summary {
+    margin-bottom: 12px;
+}
+
+/* 箇条書き */
+.publication-details li {
+    margin-bottom: 8px;
+    line-height: 1.7;
+}
