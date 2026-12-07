@@ -7,25 +7,13 @@ permalink: /members/ichizawa-kaname/
 ---
 
 <style>
-  :not([data-theme="dark"]) .bold {
-    font-weight: bold;
-    color: #005AFF;
-  }
-
-  [data-theme="dark"] .bold {
-    font-weight: bold;
-    color: #F6AA00;
-  }
-
   :not([data-theme="dark"]) .title1 {
     font-weight: bold;
-    color: #000000;
     font-size: 1.5rem;
   }
 
   [data-theme="dark"] .title1 {
     font-weight: bold;
-    color: #FFFFFF;
     font-size: 1.5rem;
   }
 
@@ -41,20 +29,24 @@ permalink: /members/ichizawa-kaname/
     text-shadow: 0px 0px 10px #005AFF;
   }
 
-  :not([data-theme="dark"]) .subtitle1 {
-    color: #4DC4FF;
-  }
-
-  [data-theme="dark"] .subtitle1 {
-    color: #FFFF80;
-  }
-
-  :not([data-theme="dark"]) .subtitle2 {
+  :not([data-theme="dark"]) .bold1 {
+    font-weight: bold;
     color: #005AFF;
   }
 
-  [data-theme="dark"] .subtitle2 {
+  [data-theme="dark"] .bold1 {
+    font-weight: bold;
     color: #F6AA00;
+  }
+
+  :not([data-theme="dark"]) .bold2 {
+    font-weight: bold;
+    color: #4DC4FF;
+  }
+
+  [data-theme="dark"] .bold2 {
+    font-weight: bold;
+    color: #FFFF80;
   }
     
   .box {
@@ -84,44 +76,40 @@ permalink: /members/ichizawa-kaname/
 
 <div class="box">
   <div class="marquee-text">
-    <span class="subtitle1">
+    <span class="bold2">
       Exploring Substrate Scope in Organic Reactions
     </span>
-    <span class="subtitle2">
+    <span class="bold1">
       Исследование диапазона субстратов в органических реакциях
     </span>
   </div>
 
   <div class="marquee-text">
-    <span class="subtitle2">
+    <span class="bold1">
       Exploration du champ d’application des substrats dans les réactions organiques
     </span>
-    <span class="subtitle1">
+    <span class="bold2">
       探討有機反應中底物的適用範圍
     </span>
   </div>
 
   <div class="marquee-text">
-    <span class="subtitle1">
+    <span class="bold2">
       Exploración del alcance de los sustratos en reacciones orgánicas
     </span>
-    <span class="subtitle2">
+    <span class="bold1">
       유기 반응에서의 기질 적용 범위 탐색
     </span>
   </div>
 
   <div class="marquee-text">
-    <span class="subtitle2">
+    <span class="bold1">
       有机反应中底物适用范围的探索
     </span>
-    <span class="subtitle1">
+    <span class="bold2">
       Untersuchung des Substratspektrums in organischen Reaktionen
     </span>
   </div>
-</div>
-
-<div style="text-align:center">
-  <img src="{{ site.baseurl }}/images/member/member/ichizawa_ga.png">
 </div>
 
 
@@ -130,12 +118,12 @@ permalink: /members/ichizawa-kaname/
 ### 1. **基質適用範囲の定量的評価**
 近年の有機合成化学の反応開発において、論文で反応例として報告される基質の数は増加しています。この傾向は、反応の有用性を示すために、基質の数が指標として用いられている現状を示しています。  
 しかし、基質の数が多くても類似した基質ばかりでは、反応の有用性を示すことはできません。有用性を示すために必要なのは数ではなく多様性ですが、基質の多様性を定量化する方法は確立されていません。  
-本研究では、 <span class="bold">基質の多様性</span> を <span class="bold">定量化</span> し、基質の数に代わる新たな反応条件の <span class="bold">評価指標</span> の確立を目指しました。
+本研究では、 <span class="bold1">基質の多様性</span> を <span class="bold1">定量化</span> し、基質の数に代わる新たな反応条件の <span class="bold1">評価指標</span> の確立を目指しました。
 
 ### 2. **分子の立体構造と三次元電子状態に基づく反応の予測と比較**
 新規有機反応や触媒の開発において、反応がどれほど多様な基質で利⽤可能なのかを⽰すことは、反応の有⽤性を証明する上で重要な情報です。  
 有機合成化学者は⽴体障害や電⼦求引性・電⼦供与性をはじめとする知⾒や経験を基に反応を設計する⼀⽅で、既存のデータ駆動型⼿法では化合物の部分構造に基づく情報が広く⽤いられています。  
-本研究では、 <span class="bold">三次元⽴体構造</span> と <span class="bold">三次元電⼦状態</span> を⽤いた反応予測や、基質類似性マップの作成により、基質適用範囲の比較を行っています。   
+本研究では、 <span class="bold1">三次元⽴体構造</span> と <span class="bold1">三次元電⼦状態</span> を⽤いた反応予測や、基質類似性マップの作成により、基質適用範囲の比較を行っています。   
 これらの方法により、既存反応の適⽤範囲と未踏領域をそれぞれ明瞭化し、データ駆動型反応開発のさらなる⾼度化を⽬指しています。
 
 
