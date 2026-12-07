@@ -25,8 +25,6 @@ Under review
 
 ## Substrate scope metrics
 
-[https://github.com/poclab-web/substrate-scope-metrics](https://github.com/poclab-web/substrate-scope-metrics)
-
 [https://github.com/poclab-web/streamlit-substrate-scope-metrics](https://github.com/poclab-web/streamlit-substrate-scope-metrics)
 
 "Substrate Scope in Organic Reactions: Comparison of Fingerprint-Based and Reactivity-Based Similarity Metrics."
