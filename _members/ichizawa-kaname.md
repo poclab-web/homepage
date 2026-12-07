@@ -7,71 +7,114 @@ permalink: /members/ichizawa-kaname/
 ---
 
 <style>
-b {
-  color: #03af7a;
-}
+  :not([data-theme="dark"]) .bold {
+    font-weight: bold;
+    color: #005AFF;
+  }
 
-.marquee {
-  overflow: hidden;
-}   
+  [data-theme="dark"] .bold {
+    font-weight: bold;
+    color: #F6AA00;
+  }
 
-.marquee-text {
-  display: inline-block;
-  padding-left: 100%;
-  white-space: nowrap;
-  animation: marquee 20s linear infinite;
-}
+  :not([data-theme="dark"]) .title1 {
+    font-weight: bold;
+    color: #000000;
+    font-size: 1.5rem;
+  }
 
-@keyframes marquee {
-  0% { transform: translate(0); }
-  100% { transform: translate(-100%); }
-}
+  [data-theme="dark"] .title1 {
+    font-weight: bold;
+    color: #FFFFFF;
+    font-size: 1.5rem;
+  }
+
+  :not([data-theme="dark"]) .title2 {
+    color: #005AFF;
+    font-size: 2rem;
+    text-shadow: 0px 0px 10px #FFFF80;
+  }
+
+  [data-theme="dark"] .title2 {
+    color: #FFFF80;
+    font-size: 2rem;
+    text-shadow: 0px 0px 10px #005AFF;
+  }
+
+  :not([data-theme="dark"]) .subtitle1 {
+    color: #4DC4FF;
+  }
+
+  [data-theme="dark"] .subtitle1 {
+    color: #FFFF80;
+  }
+
+  :not([data-theme="dark"]) .subtitle2 {
+    color: #005AFF;
+  }
+
+  [data-theme="dark"] .subtitle2 {
+    color: #F6AA00;
+  }
+    
+  .box {
+    overflow: hidden;
+    border: none;
+  }   
+
+  .marquee-text {
+    display: inline-block;
+    padding-left: 100%;
+    white-space: nowrap;
+    animation: marquee 20s linear infinite;
+  }
+
+  @keyframes marquee {
+    0% { transform: translate(0); }
+    100% { transform: translate(-100%); }
+  }
 </style>
 
 
-<center><font size="6">
-  <span style="font-weight: bold; color: #ffffff; text-shadow: 0px 0px 10px rgb(0, 90, 255);">
-    <p>
-      有機合成における<br>
-      <span style="color: #ffff80">新規データ駆動的アプローチ</span>
-      の探索
-    </p>
+<center>
+  <span class="title1">
+    有機反応における <span class="title2">基質適用範囲</span> の探索
   </span>
-</font></center>
+</center>
 
-<div class="marquee">
-  <p class="marquee-text">
-    <span style="color: #4dc4ff">
+<div class="box">
+  <div class="marquee-text">
+    <span class="subtitle1">
       Exploring New Data-Driven Approaches in Organic Synthesis
     </span>
-    <span style="color: #005aff">
+    <span class="subtitle2">
       Исследование новых подходов к органическому синтезу на основе данных
     </span>
-  </p>
-  <p class="marquee-text">
-    <span style="color: #005aff">
+  </div>
+  <div class="marquee-text">
+    <span class="subtitle2">
       Exploration de nouvelles approches fondées sur les données dans la synthèse organique
     </span>
-    <span style="color: #4dc4ff">
+    <span class="subtitle1">
       有機合成中新型數據驅動方法的探索
     </span>
-  </p>
-  <p class="marquee-text">
-    <span style="color: #4dc4ff">
+  </div>
+  <div class="marquee-text">
+    <span class="subtitle1">
       Exploración de nuevos enfoques basados en datos en la síntesis orgánica
     </span>
-    <span style="color: #005aff">
+    <span class="subtitle2">
       유기 합성에서의 새로운 데이터 기반 접근법 탐구
     </span>
-  </p>
-  <p class="marquee-text">
-    <span style="color: #005aff">
+  </div>
+  <div class="marquee-text">
+    <span class="subtitle2">
       有机合成中新型数据驱动方法的探索
     </span>
-    <span style="color: #4dc4ff">
+    <span class="subtitle1">
       Erforschung neuer datengestützter Ansätze in der organischen Synthese
     </span>
-  </p>
+  </div>
 </div>
 
 <div style="text-align:center">
@@ -84,22 +127,22 @@ b {
 ### 1. **基質適用範囲の定量的評価**
 近年の有機合成化学の反応開発において、論文で反応例として報告される基質の数は増加しています。この傾向は、反応の有用性を示すために、基質の数が指標として用いられている現状を示しています。  
 しかし、基質の数が多くても類似した基質ばかりでは、反応の有用性を示すことはできません。有用性を示すために必要なのは数ではなく多様性ですが、基質の多様性を定量化する方法は確立されていません。  
-本研究では、 <b>基質の多様性</b> を <b>定量化</b> し、基質の数に代わる新たな反応条件の <b>評価指標</b> の確立を目指しました。
+本研究では、 <span class="bold">基質の多様性</span> を <span class="bold">定量化</span> し、基質の数に代わる新たな反応条件の <span class="bold">評価指標</span> の確立を目指しました。
 
 ### 2. **分子の立体構造と三次元電子状態に基づく反応の予測と比較**
 新規有機反応や触媒の開発において、反応がどれほど多様な基質で利⽤可能なのかを⽰すことは、反応の有⽤性を証明する上で重要な情報です。  
 有機合成化学者は⽴体障害や電⼦求引性・電⼦供与性をはじめとする知⾒や経験を基に反応を設計する⼀⽅で、既存のデータ駆動型⼿法では化合物の部分構造に基づく情報が広く⽤いられています。  
-本研究では、 <b>三次元⽴体構造</b> と <b>三次元電⼦状態</b> を⽤いた反応予測や、基質類似性マップの作成により、基質適用範囲の比較を行っています。   
+本研究では、 <span class="bold">三次元⽴体構造</span> と <span class="bold">三次元電⼦状態</span> を⽤いた反応予測や、基質類似性マップの作成により、基質適用範囲の比較を行っています。   
 これらの方法により、既存反応の適⽤範囲と未踏領域をそれぞれ明瞭化し、データ駆動型反応開発のさらなる⾼度化を⽬指しています。
 
 
 ## 研究成果
 
 ### :earth_asia: **国際学術論文**
-1. Nishii, T.; <u>Ichizawa, K.</u>; Nagano, H.; Mukai, H.; Sakaguchi, D.; Gotoh, H. Predicting Substrate Reactivity in Oxidative Homocoupling of Phenols using Positive and Unlabeled Machine Learning. *ACS Omega* **2025**, *10* (42), 49805–49815.  
+1. Nishii, T.; <b><u>Ichizawa, K.</u></b>; Nagano, H.; Mukai, H.; Sakaguchi, D.; Gotoh, H. Predicting Substrate Reactivity in Oxidative Homocoupling of Phenols using Positive and Unlabeled Machine Learning. *ACS Omega* **2025**, *10* (42), 49805–49815.  
    DOI: [10.1021/acsomega.5c05523](https://doi.org/10.1021/acsomega.5c05523)
 
-2. <u>Ichizawa, K.</u>; Nishii, T.; Gotoh, H. Substrate Scope in Organic Reactions: Comparison of Fingerprint-Based and Reactivity-Based Similarity Metrics. *Journal of Chemical Information and Modeling* **2026**, *66* (7), 3878–3891.  
+2. <b><u>Ichizawa, K.</u></b>; Nishii, T.; Gotoh, H. Substrate Scope in Organic Reactions: Comparison of Fingerprint-Based and Reactivity-Based Similarity Metrics. *Journal of Chemical Information and Modeling* **2026**, *66* (7), 3878–3891.  
    DOI: [10.1021/acs.jcim.5c03167](https://doi.org/10.1021/acs.jcim.5c03167)
 
 
