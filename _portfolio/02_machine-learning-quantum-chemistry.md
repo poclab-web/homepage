@@ -1,7 +1,7 @@
 ---
 title: "機械学習×計算化学による機能性材料探索"
 excerpt: "計算化学(DFT, MD)と機械学習の融合による新規機能性材料の設計・予測・最適化<br/>
-<img src='../images/portfolio/02/GA_AWPC.png' width='500' height='300'>"
+<img src='../images/portfolio/02/GA_02.png' width='500' height='300'>"
 collection: portfolio
 published: true
 ---
