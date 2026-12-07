@@ -85,34 +85,37 @@ permalink: /members/ichizawa-kaname/
 <div class="box">
   <div class="marquee-text">
     <span class="subtitle1">
-      Exploring New Data-Driven Approaches in Organic Synthesis
+      Exploring Substrate Scope in Organic Reactions
     </span>
     <span class="subtitle2">
-      Исследование новых подходов к органическому синтезу на основе данных
+      Исследование диапазона субстратов в органических реакциях
     </span>
   </div>
+
   <div class="marquee-text">
     <span class="subtitle2">
-      Exploration de nouvelles approches fondées sur les données dans la synthèse organique
+      Exploration du champ d’application des substrats dans les réactions organiques
     </span>
     <span class="subtitle1">
-      有機合成中新型數據驅動方法的探索
+      探討有機反應中底物的適用範圍
     </span>
   </div>
+
   <div class="marquee-text">
     <span class="subtitle1">
-      Exploración de nuevos enfoques basados en datos en la síntesis orgánica
+      Exploración del alcance de los sustratos en reacciones orgánicas
     </span>
     <span class="subtitle2">
-      유기 합성에서의 새로운 데이터 기반 접근법 탐구
+      유기 반응에서의 기질 적용 범위 탐색
     </span>
   </div>
+
   <div class="marquee-text">
     <span class="subtitle2">
-      有机合成中新型数据驱动方法的探索
+      有机反应中底物适用范围的探索
     </span>
     <span class="subtitle1">
-      Erforschung neuer datengestützter Ansätze in der organischen Synthese
+      Untersuchung des Substratspektrums in organischen Reaktionen
     </span>
   </div>
 </div>
