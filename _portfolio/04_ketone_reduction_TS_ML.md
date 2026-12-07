@@ -48,69 +48,94 @@ published: true
 有機合成化学において、反応選択性や反応性の制御は重要です。特に、ケトン基 (C=O) に対する求核反応や還元反応は、反応性に富むアルコールを立体選択的に合成する方法として広く利用されています。これまでにも計算や実験、機械学習によるアプローチが試みられてきましたが、基質や反応剤の構造は多様であり、網羅的に選択性を説明することは容易ではありません。我々のグループでは、反応の本質を支配する立体電子状態の評価を軸に、計算化学とデータ駆動的アプローチを融合し、反応選択性の予測と体系的理解を目指しています。
 
 ## 研究テーマ
-### 1. ケトンの求核反応の面選択性予測
----
 
-本研究では、<span style="font-weight:700; color:#0b7285;">分子の電子状態と面選択性<a href="#facial-selectivity"><sup>2</sup></a>の相関</span>を定量的に記述する新しい手法を開発し、323 件の反応に対して <span style="font-weight:700; color:#0b7285;">面選択性を高精度に予測</span> することに成功しました。提案手法は、天然物合成や医薬品化学における立体選択的変換の設計指針としても応用可能であり、実用的な反応設計ツールとしての拡張性を持っています。
+### 1. 環状ケトンの求核反応の面選択性
 
-### 🔬 **研究手法・アプローチ**
+環状ケトンのどちらの面で反応が起こりやすいかを予測し、その違いを分子の立体・電子状態から説明しました。狙った立体構造を得るための反応設計につながる研究です。
 
-研究手法は、Salem-Klopman 式<a href="#salem-klopman"><sup>3</sup></a> に基づく反応性理論を出発点として、求核攻撃点における立体電子的要因を定量化することで特徴づけられます。理論的扱いが難しい寄与については経験的パラメータを導入し、それらをデータ駆動的に最適化することで、従来は困難だった複雑な選択性要因を体系的に理解する枠組みを構築しています。この結果、電子状態に根ざした反応選択性の予測精度が向上し、幅広い反応系に適用できる方法論として確立されています。
+[原著論文 — *Journal of Chemical Information and Modeling*（2024）](https://doi.org/10.1021/acs.jcim.4c00101)
 
-![nucleophilic addition abstract](../../images/portfolio/nucleophilic_addition_abstruct.png)
+### 2. ケトンの不斉還元におけるエナンチオ選択性
 
-### 2. ケトンの不斉還元反応の選択性解析
----
+ケトンの不斉還元で、どちらの鏡像異性体が優先して生じるかを左右する要因を調べました。目的の立体配置を持つアルコールを得るための触媒選びに役立つ知見です。
 
-この研究では、3 種類の触媒を対象にケトンの不斉還元反応を幅広く収集し、それぞれの反応で R 体と S 体のどちらが優先的に生成するかという選択性を整理しました。
+[原著論文 — *The Journal of Physical Chemistry A*（2025）](https://doi.org/10.1021/acs.jpca.5c03510)
 
-### 🔬 **研究手法・アプローチ**
+### 3. ケトン還元の位置・面選択性
 
-反応前のケトン分子 300 種類について電子密度<a href="#electron-density"><sup>4</sup></a>や静電ポテンシャル<a href="#esp"><sup>5</sup></a>を計算し、分子の電子的性質を詳細に把握しました。これらの電子構造情報を基盤に、<span style="font-weight:700; color:#0b7285;">三次元電子状態</span>をそのまま扱える CoMFA<a href="#comfa"><sup>6</sup></a> を用い、構造と選択性の関係を学習させました。このプロセスによって構築したモデルは、300 件のケトン反応について生成物の向き (R 体 / S 体) の違いを高い精度で予測できるようになりました。さらに、反応途中の構造である遷移状態を DFT<a href="#dft"><sup>7</sup></a> 計算により求め、その中で働く弱い相互作用を NCI plot<a href="#nci"><sup>8</sup></a> や SAPT<a href="#sapt"><sup>9</sup></a> 法で解析しました。これにより、<span style="font-weight:700; color:#0b7285;">不斉選択性の起源</span>を分子レベルで理解する基盤が得られました。
+複数の反応部位を持つジケトンについて、どのケトン基が、どちらの面から優先して還元されるかを予測しました。分子内の狙った位置と立体配置を選び分けるための指針につながります。
 
-<div style="text-align:center; margin: 1rem 0 1.2rem;">
-  <img src="../../images/portfolio/cbs_acetophenone.gif" width="58%" alt="不斉還元反応における遷移状態構造の例">
-</div>
-
-![asymmetric reduction analysis abstract](../../images/portfolio/shimono_abstruct.png)
-
-### 3. 競争反応実験を用いた反応性の収集
----
-
-この研究では、競争反応を利用してケトン還元反応の選択性を定量的に評価する実験手法を開発し、そのデータをもとに機械学習を用いてジケトン分子の位置選択性<a href="#regioselectivity"><sup>10</sup></a>と面選択性の両方を予測することを目指しています。複数の反応経路が同一条件下で競合する状況を観測することで、個々の基質の反応性を直接的かつ体系的に取得できる点が特徴です。
-
-### 🔬 **研究手法・アプローチ**
-
-実験面では、同一の反応条件下で二種類の基質を同時に反応させる競争反応法を用いて、ケトンの還元反応における相対的な反応速度の情報を取得しています。この手法は、絶対反応速度を測定するよりも簡便で再現性が高く、複数の基質の反応性を体系的に比較できる利点があります。
-
-計算化学の側面では、まず実験で用いた基質の構造を量子化学計算によって最安定構造へ最適化し、その構造を基盤として分子特性を抽出しています。これには電荷分布、振動特性、三次元的な電子状態などが含まれ、これらは反応性を理解する上で重要な情報として扱われています。
-
-機械学習のプロセスでは、実験から得られた反応速度と計算化学によって得られた分子記述子を組み合わせたデータセットを用いて予測モデルを構築しています。このモデルによって反応速度を予測し、その結果をもとにジケトンにおける還元の位置選択性と面選択性を予測するという体系的なアプローチを実現しています。
-
-![competitive reaction abstract](../../images/portfolio/competitive_reaction_abstruct.png)
-
----
-
-### 🔍 **学術的・産業的意義**
-反応の本質を支配する立体電子状態の評価を軸として、遷移状態解析とデータ駆動的アプローチを融合することで、さまざまな基質や反応剤に対する反応選択性の網羅的理解が可能になります。これは、新規反応条件の設計、触媒開発、合成経路の効率化に資する基盤技術です。
+[原著論文 — *JACS Au*（2026）](https://doi.org/10.1021/jacsau.6c01269)
 
 ## 学会発表・受賞
 
-### 2025年度
+<details markdown="1">
+<summary>2026年度（発表8件）</summary>
+
+- 2026年11月11日: 坂口 大門, 川崎 太勢, 板倉 茉由, 多田 知弘, 五東 弘昭. 「競争反応の実験データと立体電子状態インフォマティクスを用いたケトン還元の位置・面選択性予測」. [第49回ケモインフォマティクス討論会](https://sites.google.com/view/chemoinfo2026/プログラム), 奈良県コンベンションセンター, 2O08.
+- 2026年10月22日: 板倉 茉由, 川崎 太勢, 尾石 智紀, 坂口 大門, 五東 弘昭. 「データ駆動型解析によるケトン還元反応に内在する物理有機化学的原理の抽出」. [第16回CSJ化学フェスタ2026](https://festa.csj.jp/2026/program/index.html), タワーホール船堀, P8-005. 板倉 茉由さんが**優秀ポスター発表賞**を受賞.
+- 2026年10月20日: 坂口 大門, 川崎 太勢, 板倉 茉由, 多田 知弘, 五東 弘昭. 「反応速度のデータ化と立体電子状態インフォマティクスによるケトン還元の位置・面選択性予測」. [第16回CSJ化学フェスタ2026](https://festa.csj.jp/2026/program/index.html), タワーホール船堀, P1-001. 坂口 大門さんが**優秀ポスター発表賞**を受賞.
+- 2026年10月20日: 一澤 要守, 西井 崇文, 下野 真輝, 坂口 大門, 五東 弘昭. 「立体・電子状態に基づくケトン不斉還元反応の比較」. [第16回CSJ化学フェスタ2026](https://festa.csj.jp/2026/program/index.html), タワーホール船堀, P1-043.
+- 2026年9月11日: 坂口 大門, 川崎 太勢, 板倉 茉由, 多田 知弘, 五東 弘昭. 「反応速度のデータ化と立体電子状態インフォマティクスによるケトン還元の位置・面選択性予測」. [第36回基礎有機化学討論会](https://chem.s.kanazawa-u.ac.jp/coord/event/poc36/), 金沢市文化ホール.
+- 2026年6月4日: 坂口 大門, 下野 真輝, 五東 弘昭. 「遷移状態の非共有結合相互作用場のデータ駆動解析による反応選択性の予測と解釈」. [日本コンピュータ化学会2026年春季年会](https://www.sccj.net/events/nenkai/2026sp/program.html), 東京科学大学, 1P05. 坂口 大門さんが[**優秀ポスター賞**を受賞](https://www.sccj.net/aboutus/award/).
+- 2026年6月4日: 板倉 茉由, 川崎 太勢, 尾石 智紀, 坂口 大門, 五東 弘昭. 「データ駆動解析によるケトン還元反応に内在する物理有機化学的原理の抽出」. [日本コンピュータ化学会2026年春季年会](https://www.sccj.net/events/nenkai/2026sp/program.html), 東京科学大学, 1O06.
+- 2026年5月16日: 板倉 茉由, 川崎 太勢, 尾石 智紀, 坂口 大門, 五東 弘昭. 「データ駆動型解析によるケトン還元反応に内在する物理有機化学的原理の抽出」. 第90回有機合成化学協会関東支部シンポジウム（横浜シンポジウム）, 慶應義塾大学矢上キャンパス, C26.
+
+</details>
+
+<details markdown="1">
+<summary>2025年度（発表4件）</summary>
+
+- 2026年2月18日: D. Sakaguchi, M. Shimono, H. Gotoh. Fusion of transition state analysis and data-driven approach for stereoselectivity prediction in asymmetric ketone reduction. [Gaussian Workshop](https://www.hulinks.co.jp/2025/12/16/gaussian-workshop/), 東京科学大学.
 - 2025年12月: D. Sakaguchi, M. Shimono, H. Gotoh. Fusion of transition state analysis and data-driven approach for stereoselectivity prediction in asymmetric ketone reduction. Pacifichem, Hawaii.
+- 2025年11月19日: D. Sakaguchi, M. Shimono, H. Gotoh. Analysis of Asymmetric Reduction of Ketones Using Three-Dimensional Electronic States. 第9回ケモインフォマティクス秋の学校, 奈良春日野国際フォーラム, P-8.
 - 2025年10月: 板倉 茉由さんが [第15回CSJ化学フェスタ2025で「優秀ポスター発表賞」を受賞](https://www.ynu.ac.jp/hus/engk2/34505/detail.html). 受賞発表タイトル: 「競争反応の実験データを活用したケトンの還元選択性の予測」.
 
-### 2024年度
+</details>
+
+<details markdown="1">
+<summary>2024年度（発表4件）</summary>
+
 - 2024年12月: 坂口 大門さんが [第47回ケモインフォマティクス討論会で優秀講演賞を受賞](https://www.ynu.ac.jp/hus/engk2/32847/detail.html).
-- 2024.12.17-18: 坂口 大門, 下野 真輝, 五東 弘昭. ケトンの不斉還元反応に関する関連研究を [第47回ケモインフォマティクス討論会](https://sites.google.com/view/chemoinfo2024/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0?authuser=0) で発表. 金沢.
+- 2024年12月18日: 坂口 大門, 下野 真輝, 五東 弘昭. 「電子状態を評価する分子場解析法を用いたケトンの不斉還元反応のエナンチオ選択性の予測と解釈」. [第47回ケモインフォマティクス討論会](https://sites.google.com/view/chemoinfo2024/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0?authuser=0), 金沢商工会議所, O19.
+- 2024年10月24日: 川崎 太勢, 坂口 大門, 多田 知弘, 伴 尚哉, 五東 弘昭. 「競争反応を用いたケトンの還元選択性の網羅的な定量実験法の開発」. 第14回CSJ化学フェスタ, タワーホール船堀, P9-009.
+- 2024年10月22日: 下野 真輝, 坂口 大門, 五東 弘昭. 「分子場解析法によるケトンの不斉水素化反応の面選択性の予測と解釈」. 第14回CSJ化学フェスタ, タワーホール船堀, P1-016.
 - 2024.10.20: 坂口 大門, 五東 弘昭. 立体電子状態を評価する機械学習モデルによるケトンの求核反応の面選択性の予測と解釈. [日本コンピュータ化学会2024年秋季年会](https://touche-np.org/sccj), 室蘭, 1O07.
+- 2024年9月12日: 坂口 大門, 五東 弘昭. 「立体電子状態を評価する機械学習モデルによるケトンの求核反応の面選択性の予測と解釈」. 第34回基礎有機化学討論会, 札幌コンベンションセンター, 2A02.
+- 2024年9月12日: 下野 真輝, 坂口 大門, 五東 弘昭. 「分子場解析法によるケトンの不斉水素化反応の面選択性の予測と解釈」. 第34回基礎有機化学討論会, 札幌コンベンションセンター, 2P149.
+
+</details>
+
+<details markdown="1">
+<summary>2023年度（発表3件）</summary>
+
+- 2023年11月30日: D. Sakaguchi, H. Gotoh. Explanation and prediction of nucleophilic reaction’s facial selectivity of cyclic ketones by calculating steric and orbital factor. 第8回ケモインフォマティクス秋の学校, 奈良春日野国際フォーラム, P-6.
+- 2023年10月18日: 坂口 大門, 下野 真輝, 五東 弘昭（発表者: 下野 真輝）. 「分子場解析法を用いた立体因子の定量と可視化によるケトンの還元面選択性の予測と解釈」. CSJ化学フェスタ, タワーホール船堀, P5-002.
+- 2023年10月17日: 坂口 大門, 五東 弘昭. 「剛体球原子モデルを用いた立体因子の定量によるケトンの還元面選択性の予測と解釈」. CSJ化学フェスタ, タワーホール船堀, P1-002.
+
+</details>
+
+<details markdown="1">
+<summary>2022年度（発表2件）</summary>
+
+- 2022年11月18日: 坂口 大門, 五東 弘昭. 「三次元モデルによる立体障害の定量化・ケトンの還元選択性の予測と反応機構の解明」. 第45回ケモインフォマティクス討論会, 九州大学筑紫キャンパス, 1A-06.
+- 2022年10月18日: 坂口 大門, 五東 弘昭. 「幾何学計算による立体障害の定量化・ケトンの還元選択性の予測と反応機構の解明」. CSJ化学フェスタ, タワーホール船堀, P2-003.
+
+</details>
+
+<details markdown="1">
+<summary>2021年度（発表1件）</summary>
+
+- 2021年10月19日: 坂口 大門, 五東 弘昭. 「立体障害の定量化によるケトンの還元の立体選択性の予測」. CSJ化学フェスタ, オンライン, P1-006.
+
+</details>
 
 ## 関連リンク
 - [横浜国立大学プレスリリース: 分子の電子状態の解析による化学反応選択性の予測モデルの開発](https://www.ynu.ac.jp/hus/koho/31704/detail.html)
 - [ケムステ: 機械学習と計算化学を融合したデータ駆動的な反応選択性の解明](https://www.chem-station.com/blog/2024/04/nack.html)
 
 ## 関連論文
-- Sakaguchi, D.; Kawasaki, T.; Itakura, M.; Tada, C.; Gotoh, H. "Competition Experiment-Based Kinetic Analysis of Ketone Reductions and Data-Driven Prediction of Regioselectivity." (2025) preparing.
+- [**Sakaguchi**, D.](https://scholar.google.com/citations?user=vYnG95MAAAAJ&hl=en&oi=sra); Kawasaki, T.; Itakura, M.; [Tada, C.](https://scholar.google.com/citations?user=u-XfXNMAAAAJ&hl=en&oi=sra); [Gotoh, H.](https://scholar.google.com/citations?user=R-J5YZsAAAAJ&hl=en&oi=sra). "[Competition-Derived Relative Reactivity and 3D Electronic-State Analysis of Site- and Facial Selectivity in NaBH₄/MeOH Ketone Reductions](https://doi.org/10.1021/jacsau.6c01269)." *JACS Au* 6.9 (2026), 5465–5477.
 - Sakaguchi, D.; Shimono, M.; Gotoh, H. "[Analysis of Asymmetric Reduction of Ketones Using Three-Dimensional Electronic States.](https://doi.org/10.1021/acs.jpca.5c03510)" The Journal of Physical Chemistry A 129.39 (2025): 8945-8958.
 - 坂口 大門, 五東 弘昭. "[立体電子状態の定量評価による求核反応の面選択性の起源の解明.](https://doi.org/10.2477/jccj.2024-0043)" Journal of Computer Chemistry, Japan 24.1 (2025): A18-A24.
 - Sakaguchi, D.; Gotoh, H. "[Using Three-Dimensional Information to Predict and Interpret the Facial Selectivities of Nucleophilic Additions to Cyclic Ketones.](https://doi.org/10.1021/acs.jcim.4c00101)" Journal of Chemical Information and Modeling 64.8 (2024): 3213-3221.
