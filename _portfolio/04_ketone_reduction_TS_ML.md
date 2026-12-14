@@ -7,73 +7,139 @@ collection: portfolio
 published: true
 ---
 
-## プロジェクト概要
-分子の立体的な電子状態に着目し、化学反応の反応性を予測・解明する研究に取り組んでいます。実験・量子化学計算・機械学習を融合することで、分子の構造と反応性の関係を定量的に明らかにし、化学反応の理解や合理的な反応設計につながる新たな指針の構築を目指しています。 
+<style>
+.ketone-project {
+  --accent: #0b7285;
+  --tint: #f0f9fa;
+  --outline: #b8dadd;
+}
+html[data-theme="dark"] .ketone-project {
+  --accent: #8de1eb;
+  --tint: #263e43;
+  --outline: #63898e;
+}
+.ketone-project h2 {
+  scroll-margin-top: 6rem;
+  margin: 1.5em 0 .75em;
+  padding: .45em .75em;
+  border: 0;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  background: var(--tint);
+}
+.ketone-project h3 { scroll-margin-top: 6rem; }
+.ketone-project .members, .ketone-project .keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4em 1em;
+  margin-bottom: .8em;
+}
+.ketone-project .keywords { gap: .45em; font-size: .8em; }
+.ketone-project .keywords span {
+  padding: .2em .75em;
+  background: var(--tint);
+  border-radius: 1em;
+}
+.ketone-project .topics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+.ketone-project .topics a {
+  display: flex;
+  flex-direction: column;
+  gap: .6em;
+  padding: 1em;
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+  font-size: .9em;
+}
+.ketone-project .topics strong, .ketone-project .topics small {
+  color: var(--accent);
+}
+.ketone-project .topics small { margin-top: auto; }
+.ketone-project .topics a:hover, .ketone-project .topics a:focus-visible {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+@media (max-width: 760px) {
+  .ketone-project .topics { grid-template-columns: 1fr; }
+}
+</style>
 
-<div style="padding: 0.9rem 1rem; margin: 1rem 0 1.3rem; background: #f7fafc; border-left: 4px solid #2b8a3e; color: #494e52;">
-<strong>キーワード</strong>: DFT計算 / 電子状態 / 遷移状態解析 / 反応選択性 / 求核反応 / 不斉還元 / 位置選択性 / 機械学習
+<div class="ketone-project" markdown="1">
+<div class="members" role="group" aria-label="メンバー">
+  <a href="{{ site.baseurl }}/members/sakaguchi-daimon/">坂口 大門</a>
+  <a href="{{ site.baseurl }}/members/ichizawa-kaname/">一澤 要守</a>
+  <span>板倉 茉由</span><span>尾石 智紀</span><span>西 晃介</span>
+</div>
+<div class="keywords" role="group" aria-label="キーワード">
+  <span>DFT計算</span><span>電子状態</span><span>遷移状態解析</span><span>反応選択性</span>
+  <span>求核反応</span><span>不斉還元</span><span>位置選択性</span><span>機械学習</span>
 </div>
 
-## メンバー
-- [坂口 大門]({{ site.baseurl }}/members/sakaguchi-daimon/)
-- [一澤 要守]({{ site.baseurl }}/members/ichizawa-kaname/)
-- 板倉 茉由
-- 尾石 智紀
-- 西 晃介
+<h2 id="研究目的">研究目的</h2>
 
-## 研究の流れ
+私たちは、こうした分子の構造と性質の関係を、**化学と情報科学**の両面から解き明かす研究グループです。化学実験や計算化学から得られる情報を活用し、新しい分子や材料の発見・設計を目指しています。
 
-実験・DFT計算・遷移状態解析で反応データを集め、三次元電子状態や相互作用特徴を抽出し、機械学習で選択性を予測・解釈します。
+<h2 id="研究テーマ一覧">研究テーマ一覧</h2>
 
-<div style="text-align:center; margin: 1rem 0 1.6rem;">
-  <img src="../../images/portfolio/QSSR_abstruct.png" width="100%" alt="実験と計算を組み合わせたケトン反応選択性研究の概要">
-</div>
+<nav class="topics" aria-label="研究テーマの目次">
+  <a href="#theme-1">
+    <strong>01　面選択性</strong>
+    <span>環状ケトンの求核反応では、どちらの面から反応する？</span>
+    <small>詳しく見る →</small>
+  </a>
+  <a href="#theme-2">
+    <strong>02　不斉選択性</strong>
+    <span>ケトンの不斉還元では、R体とS体のどちらができやすい？</span>
+    <small>詳しく見る →</small>
+  </a>
+  <a href="#theme-3">
+    <strong>03　位置・面選択性</strong>
+    <span>ジケトンのどの位置が、どちらの面から還元される？</span>
+    <small>詳しく見る →</small>
+  </a>
+</nav>
 
-<div style="display:flex; flex-wrap:wrap; gap:12px; margin: 0 0 1.4rem;">
-  <div style="flex:1; min-width:220px; padding:12px 14px; background:#f8fbf8; border:1px solid #d9ece2; border-radius:8px; color:#494e52;">
-    <strong>1. データ取得</strong><br/>
-    競争反応実験、量子化学計算、遷移状態解析から反応性データを収集
-  </div>
-  <div style="flex:1; min-width:220px; padding:12px 14px; background:#fffaf3; border:1px solid #f0e0bc; border-radius:8px; color:#494e52;">
-    <strong>2. 特徴量設計</strong><br/>
-    電子密度、静電ポテンシャル、相互作用領域、三次元電子状態を定量化
-  </div>
-  <div style="flex:1; min-width:220px; padding:12px 14px; background:#f8f6ff; border:1px solid #ddd7ff; border-radius:8px; color:#494e52;">
-    <strong>3. 予測と解釈</strong><br/>
-    面選択性・不斉選択性・位置選択性を予測し、決定要因を解明
-  </div>
-</div>
+<h2 id="研究の背景">研究の背景</h2>
 
-## 研究の背景
-有機合成化学では、分子の電子状態や立体構造のわずかな違いで、反応の進みやすさや生成物の構造が変化します。そのため、目的とする化合物を効率よく合成するには、反応性を制御することが重要です。 
+有機合成化学では、分子の電子状態や立体構造のわずかな違いで、反応の進みやすさや生成物の構造が変化します。そのため、目的とする化合物を効率よく合成するには、反応性を制御することが重要です。
 
-これまでも、実験や計算化学、機械学習を用いて反応の仕組みを解析する研究が進められてきました。しかし、多様な反応に対し、反応性の決定要因を説明することは容易ではありません。 
+これまでも、実験や計算化学、機械学習を用いて反応の仕組みを解析する研究が進められてきました。しかし、多様な反応に対し、反応性の決定要因を説明することは容易ではありません。
 
-そこで我々のグループでは、機械学習に適したデータを収集する実験手法の確立から、量子化学計算で得られる分子の立体的な電子状態を活用した機械学習モデルの構築を通して、分子構造と反応性の関係性を定量的に解明することに取り組んでいます。 
+そこで我々のグループでは、機械学習に適したデータを収集する実験手法の確立から、量子化学計算で得られる分子の立体的な電子状態を活用した機械学習モデルの構築を通して、分子構造と反応性の関係性を定量的に解明することに取り組んでいます。
 
-実験・量子化学計算・機械学習による統合的な解析を通じて、効率的な反応設計や新たな化学反応の開発を目指しています。 
+実験・量子化学計算・機械学習による統合的な解析を通じて、効率的な反応設計や新たな化学反応の開発を目指しています。
 
-## 研究テーマ
+![実験と計算を組み合わせたケトン反応選択性研究の概要](../../images/portfolio/QSSR_abstruct.png)
+
+<h2 id="研究テーマ">研究テーマ</h2>
 
 ### 1. 環状ケトンの求核反応の面選択性
+{: #theme-1}
 
 環状ケトンのどちらの面で反応が起こりやすいかを予測し、その違いを分子の立体・電子状態から説明しました。狙った立体構造を得るための反応設計につながる研究です。
 
 [原著論文 — *Journal of Chemical Information and Modeling*（2024）](https://doi.org/10.1021/acs.jcim.4c00101)
 
 ### 2. ケトンの不斉還元におけるエナンチオ選択性
+{: #theme-2}
 
 ケトンの不斉還元で、どちらの鏡像異性体が優先して生じるかを左右する要因を調べました。目的の立体配置を持つアルコールを得るための触媒選びに役立つ知見です。
 
 [原著論文 — *The Journal of Physical Chemistry A*（2025）](https://doi.org/10.1021/acs.jpca.5c03510)
 
 ### 3. ケトン還元の位置・面選択性
+{: #theme-3}
 
 複数の反応部位を持つジケトンについて、どのケトン基が、どちらの面から優先して還元されるかを予測しました。分子内の狙った位置と立体配置を選び分けるための指針につながります。
 
 [原著論文 — *JACS Au*（2026）](https://doi.org/10.1021/jacsau.6c01269)
 
-## 学会発表・受賞
+<h2 id="学会発表受賞">学会発表・受賞</h2>
 
 <details markdown="1">
 <summary>2026年度（発表8件）</summary>
@@ -136,11 +202,7 @@ published: true
 
 </details>
 
-## 関連リンク
-- [横浜国立大学プレスリリース: 分子の電子状態の解析による化学反応選択性の予測モデルの開発](https://www.ynu.ac.jp/hus/koho/31704/detail.html)
-- [ケムステ: 機械学習と計算化学を融合したデータ駆動的な反応選択性の解明](https://www.chem-station.com/blog/2024/04/nack.html)
-
-## 関連論文
+<h2 id="関連論文">関連論文</h2>
 - [**Sakaguchi**, D.](https://scholar.google.com/citations?user=vYnG95MAAAAJ&hl=en&oi=sra); Kawasaki, T.; Itakura, M.; [Tada, C.](https://scholar.google.com/citations?user=u-XfXNMAAAAJ&hl=en&oi=sra); [Gotoh, H.](https://scholar.google.com/citations?user=R-J5YZsAAAAJ&hl=en&oi=sra). "[Competition-Derived Relative Reactivity and 3D Electronic-State Analysis of Site- and Facial Selectivity in NaBH₄/MeOH Ketone Reductions](https://doi.org/10.1021/jacsau.6c01269)." *JACS Au* 6.9 (2026), 5465–5477.
 - Sakaguchi, D.; Shimono, M.; Gotoh, H. "[Analysis of Asymmetric Reduction of Ketones Using Three-Dimensional Electronic States.](https://doi.org/10.1021/acs.jpca.5c03510)" The Journal of Physical Chemistry A 129.39 (2025): 8945-8958.
 - 坂口 大門, 五東 弘昭. "[立体電子状態の定量評価による求核反応の面選択性の起源の解明.](https://doi.org/10.2477/jccj.2024-0043)" Journal of Computer Chemistry, Japan 24.1 (2025): A18-A24.
