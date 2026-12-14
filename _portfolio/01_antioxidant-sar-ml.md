@@ -1,7 +1,7 @@
 ---
 title: "抗酸化能の解明と活性予測研究"
 excerpt: "実験化学と計算化学、機械学習を用いることにより、食品などの抗酸化能について全体像の解明を目指しています-<br/>
-<img src='https://github.com/poclab-web/homepage/blob/feature/nagata2/images/portfolio/antioxidant.png' width='500' height='300'>"
+<img src='../images/portfolio/antioxidant.png' width='500' height='300'>"
 collection: portfolio
 published: true
 ---
