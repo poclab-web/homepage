@@ -1,7 +1,7 @@
 ---
 title: "抗酸化能の解明と活性予測研究"
 excerpt: "実験化学と計算化学、機械学習を用いることにより、食品などの抗酸化能について全体像の解明を目指しています-<br/>
-<img src='../images/portfolio/antioxidant.png' width='500' height='300'>"
+<img src='../images/portfolio/food_informatics_flowchart.png' width='500' height='300'>"
 collection: portfolio
 published: true
 ---
@@ -49,7 +49,7 @@ published: true
 
 これまで取り組んできた抗酸化能や金属キレート能の評価を出発点に、**フェロトーシスの制御や代謝への影響**といった細胞応答にも研究を広げます。化学的な測定値と生物学的な応答を結びつけることで、**食品成分の機能性評価から、目的とする生物活性を持つ化合物の探索・設計まで**、幅広く活用できる研究基盤の構築を目指します。
 
-<img width="1658" height="1097" alt="image" src="https://github.com/user-attachments/assets/8926a00e-96da-4186-a305-5d30a678d5da" />
+<img width="1658" height="1097" alt="image" src="../images/portfolio/antioxidant.png" />
 
 ## 実績
 
