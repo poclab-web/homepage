@@ -11,3 +11,6 @@ end
 
 gem 'github-pages'
 gem 'connection_pool', '2.5.0'
+
+# Windows does not provide a system zoneinfo database.
+gem 'tzinfo-data', platforms: [:windows]
