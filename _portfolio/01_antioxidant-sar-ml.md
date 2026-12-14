@@ -105,9 +105,8 @@ published: true
 
 ### 関連論文
 
-- [DPPH Measurement for Phenols and Prediction of Antioxidant
-Activity of Phenolic Compounds in Food](https://doi.org/10.3390/cimb48010012)
-   *Current Issues in Molecular Biology*, 2026, Vol.41, No.1, pp.12
+- [DPPH Measurement for Phenols and Prediction of Antioxidant Activity of Phenolic Compounds in Food](https://doi.org/10.3390/cimb48010012)  
+  *Current Issues in Molecular Biology*, 2026, Vol.41, No.1, pp.12
 
 - [Identification of a novel tetrahydroxynaphthalene derivative by chemical screening with ferroptosis inhibitory activity and promising therapeutic potential](https://www.tandfonline.com/doi/abs/10.1080/10715762.2025.2497033)  
   *Free Radical Research*, 2025, Vol.59, Issue.4, pp.321-331
@@ -130,16 +129,29 @@ Activity of Phenolic Compounds in Food](https://doi.org/10.3390/cimb48010012)
 - [Singlet-Oxygen-Scavenging Activity of Small Molecule Compounds by Using Machine Learning](https://www.mdpi.com/2076-3921/10/11/1751)  
   *Antioxidants*, 2021, Vol.10, No.11, pp.1751
 
-### 学会発表(2025年度)
+### 学会発表
+#### 2026年度
+- 日本コンピュータ化学会2026春季年会 (発表番号 : 1O05)
+- 日本分析化学会第75年会 (発表番号 : Y2004)
+- ICPH & ICoFF 2026 (発表番号 : POS-027, POS-099)  
+** Student Award : **
+- 第16回CSJ化学フェスタ (発表番号 : P3-005, P4-052)  
+** 優秀ポスター賞 : **
+- CBI学会2026年大会 (発表番号 : P02-10, P06-08)
+- 分析イノベーション交流会 (発表番号 : UP-08)
+- 第17回スクリーニング学研究会 (発表番号 : A47)
+- 日本コンピュータ化学会2026秋季年会 (発表番号 : 2P10)
+- 第19回日本ポリフェノール学会 (発表番号 : P-14, P-15)  
+** 最優秀若手ポスター賞 : **
 
-- Takafumi Nishii, Chihiro Tada, Kaname Ichizawa, Takujiro Homma, and Hiroaki Gotoh  
-  **Efficient Discovery of Ferroptosis Inhibitors in the Biphenol Space via Synthetic Feasibility Prediction using Positive-Unlabeled Machine Learning**(CBI学会2025年大会)
+<details>
+  <summary>昨年度以前</summary>
 
-- 多田知弘, 加藤琉久, 西井崇文, 本間拓二郎, 五東弘昭  
-  **量子化学計算・実験化学・細胞実験を統合したフェロトーシス阻害剤の探索**(第15回CSJ化学フェスタ2025)
+#### 2025年度
+- 第15回CSJ化学フェスタ (発表番号 : P2-61, P2-63)
+- CBI学会2025年大会 (発表番号 : P02-08)
 
-- 加藤琉久, 多田知弘, 山内萌衣花, 五東弘昭.  
-  **DPPH測定と機械学習を用いたフェノール類の抗酸化能予測**(第15回CSJ化学フェスタ2025)
+</details>
 
 ## 研究費
 - 抗酸化性を示す食品成分の解明と網羅的予測([KAKEN 24K08785](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24K08785/))
