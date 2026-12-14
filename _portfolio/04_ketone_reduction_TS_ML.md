@@ -218,12 +218,6 @@ html[data-theme="dark"] .ketone-project {
 </div>
 
 
-## メンバー
-- [坂口 大門]({{ site.baseurl }}/members/sakaguchi-daimon/)
-- [一澤 要守]({{ site.baseurl }}/members/ichizawa-kaname/)
-- 板倉 茉由
-- 尾石 智紀
-
 <h2 id="研究目的">研究目的</h2>
 
 私たちは、こうした分子の構造と性質の関係を、**化学と情報科学**の両面から解き明かす研究グループです。化学実験や計算化学から得られる情報を活用し、新しい分子や材料の発見・設計を目指しています。
