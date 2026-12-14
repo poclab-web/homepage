@@ -121,7 +121,7 @@ permalink: /members/tada-chihiro/
     </nav>
   </div>
   <img class="tada-profile__photo"
-       src="{{ '/assets/images/members/tada/profile.webp' | relative_url }}"
+       src="{{ site.baseurl }}/images/member/member/tada/profile.jpg"
        alt=""
        width="150">
 </div>
@@ -131,7 +131,7 @@ permalink: /members/tada-chihiro/
 ### 実験・計算・機械学習で分子の性質を理解する
 
 <figure style="max-width: 760px; margin: 1rem auto 1.5rem;">
-  <img src="{{ '/assets/images/members/tada/research-approach.png' | relative_url }}"
+  <img src="{{ site.baseurl }}/images/member/member/tada/research-approach.png"
        alt="実験・計算化学・機械学習を双方向の矢印で結び、それぞれの長所と課題を示した図"
        style="display: block; width: 100%; height: auto;">
 </figure>
