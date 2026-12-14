@@ -23,7 +23,7 @@ repository               : "poclab-web/homepage"
 author:
   # Biographic information
   avatar           : "poclab-logo.png"
-  # name             : "POCLAB"
+  name             : "PI: Hiroaki Gotoh"
   # pronouns         : # example: "she/her"  
   # bio              : "Physical Organic Chemistry Laboratory"
   location         : "Yokohama, Japan"

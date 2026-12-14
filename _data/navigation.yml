@@ -29,5 +29,8 @@ main:
   - title: "Collaboration"
     url: /collaboration/
 
-  - title: "join"
+  - title: "Join"
     url: /join/
+
+  - title: "Invited Talks"
+    url: /invited-talks/
