@@ -49,7 +49,7 @@ published: true
 
 これまで取り組んできた抗酸化能や金属キレート能の評価を出発点に、**フェロトーシスの制御や代謝への影響**といった細胞応答にも研究を広げます。化学的な測定値と生物学的な応答を結びつけることで、**食品成分の機能性評価から、目的とする生物活性を持つ化合物の探索・設計まで**、幅広く活用できる研究基盤の構築を目指します。
 
-<img width="1658" height="1097" alt="image" src="../images/portfolio/antioxidant.png" />
+![]({{ site.baseurl }}//images/portfolio/antioxidant.png)
 
 ## 実績
 
