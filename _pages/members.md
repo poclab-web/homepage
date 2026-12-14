@@ -24,7 +24,7 @@ author_profile: true
 | M1 | kato riku ||
 | M1 | watanabe kakeru ||
 | B4 | oishi tomoki ||
-| B4 | tsuboi kazuma||
+| B4 | [tsuboi kazuma]({{ site.baseurl }}/members/tsuboi-kazuma/)||
 | B4 | yoshioka tatsuki ||
 | B3 | tanaka kotoha ||
 | B3 | nagata takeya ||
