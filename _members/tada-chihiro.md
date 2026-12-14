@@ -164,7 +164,7 @@ permalink: /members/tada-chihiro/
 
 | 年 | 学会・大会 | 賞名 | 横浜国立大学の記事 |
 | --- | --- | --- | --- |
-| 2026 | 第19回日本ポリフェノール学会学術集会 | **[最優秀若手ポスター発表賞](https://sites.google.com/view/polyphenol19/%E3%83%9B%E3%83%BC%E3%83%A0)** | 近日公開 |
+| 2026 | 第19回日本ポリフェノール学会学術集会 | **[最優秀若手ポスター発表賞](https://sites.google.com/view/polyphenol19/%E3%83%9B%E3%83%BC%E3%83%A0)** | [受賞記事・写真](https://www.ynu.ac.jp/hus/engk/025532/detail.html) |
 | 2026 | 日本コンピュータ化学会2026年秋季年会 | **[優秀ポスター賞](https://sites.google.com/view/2026au/%E3%83%9B%E3%83%BC%E3%83%A0)** | [受賞記事・写真](https://www.ynu.ac.jp/hus/engk/025479/detail.html) |
 | 2026 | 第16回CSJ化学フェスタ | **[優秀ポスター発表賞](https://festa.csj.jp/2026/document/award.pdf#page=2)** | 近日公開 |
 | 2026 | ICPH & ICoFF 2026 | **[Student Presentation Award（ポスター発表）](https://smartconf.jp/content/icph-icoff2026/award_winners)** | [受賞記事・写真](https://www.ynu.ac.jp/hus/engk/023727/detail.html) |
