@@ -17,7 +17,7 @@ published: true
 ## 2. メンバー
 - 松元遊人
 - 小出雄也
-- 坪井一馬
+- [坪井一馬]({{ site.baseurl }}/members/tsuboi-kazuma/)
 - 田中袴十華
 
 ## 3. 研究内容
@@ -44,13 +44,22 @@ published: true
 ### これまでの研究
 
 ### 文書情報に基づく化学知識の抽出と定量化
+
+<img src="{{ site.baseurl }}/images/portfolio/matsumoto_abstruct.png">
+<span style="font-size: 0.6em;">Reprinted with permission from Matsumoto, Y.; Gotoh, H. J. Chem. Inf. Model. 2024, 64, 119–127. Copyright 2023 American Chemical Society.</span>
+
 　化合物の抗酸化能に関する論文・計1,744報を、言語モデル**Word2Vec**により解析した結果、化合物名に対応する**埋め込み表現**が、その化合物の化学的性質と強い相関を持つことを確認した。論文の文脈に基づいて「類似している」と判断された化合物同士について、実際の化学構造も類似していることを定量的に示した。
 
 ### 構造情報と文書情報の統合による高精度な予測: Fp Doc2Vecモデル
+
+<img src="{{ site.baseurl }}/images/portfolio/koide_abstruct.png">
+<span style="font-size: 0.6em;">Reprinted with permission from Matsumoto, Y.; Koide, Y.; Gotoh, H. J. Chem. Inf. Model. 2026, 66, 14530–14542. Copyright 2026 American Chemical Society.</span>
+
 　分子の構造情報と論文情報を統合したモデル**Fp Doc2Vec**を開発し、従来の構造情報のみを用いた予測に比べて、その化合物の10種類の生物学的役割(データベースに基づいて付与された役割)の有無の予測精度の大幅な向上を実現した。また、学習に使用されていない新規化合物に対しても高い予測性能を示した。また、**SHAP**という手法を用いて、予測に対してどの部分構造が強く影響したと考えられるかを可視化し、化学的な妥当性を確認した。
 
-### 新規な言語モデルの活用
-　最近では、複雑な文章の文脈や専門的な化学用語をより深く捉えるため、**大規模言語モデル**(Large Language Model; LLM)を積極的に活用している。特に**BERT**を活用することで、各化合物の生物学的役割の有無を高い精度で予測できることを確認した。
+### 自然言語情報に基づき潜在空間経由で化合物構造を生成するモデルの開発
+
+　データベースにある化合物の構造を表すSMILESと，その活性や役割等を自然言語として記述した説明文とを対応づける深層学習モデルを開発し，一部の系列変換型モデルを上回る精度を達成．今後は潜在空間を活用した「自然言語駆動型」での化合物探索モデルへの発展が期待される．
 
 ### 補足
 1. **自然言語処理**とは、人間が普段扱う日本語や英語などの自然言語を、コンピュータによって適切に扱うことのできるようにするための技術の総称である。
@@ -93,5 +102,21 @@ published: true
   *JCIM*, 2024, Vol. 64, No. 1, pp. 119
 - [Predicting Chemical Roles from Database Descriptions Using Natural Language Processing](https://doi.org/10.1021/acs.jcim.6c01643)
   *JCIM*, 2026, Vol. 66, No. 22, pp. 14530
+
+## 7. 主な学会発表
+
+• Yuto Matsumoto, Hiroaki Gotoh. “Embedding of compounds names from antioxidant articles is related to compound’s features”, [第8回ケモインフォマティクス秋の学校](https://www-dsc.naist.jp/dsc_naist/autumn_school2023/), 2023.11.30.
+
+• 松元 遊人, 小出雄也, 五東 弘昭. “化合物の物性予測を組み込んだ新規自然言語処理モデルと新規記述子の作成“,  [第47回ケモインフォマティクス討論会](https://sites.google.com/view/chemoinfo2024), 2024.12.17.
+
+• 小出雄也, 松元 遊人, 五東 弘昭. “自然言語処理による化合物説明文の解析を用いた生物学的役割の予測“,  [日本コンピュータ化学会2025年春季年会](https://www.sccj.net/events/nenkai/2025sp/), 2025.6.6.
+
+• 小出雄也, 松元 遊人, 五東 弘昭. “自然言語処理による化合物説明文の解析を用いた生物学的役割の予測と解釈“,  [第15回CSJ化学フェスタ](https://festa.csj.jp/2025/), 2025.10.24.
+
+• Yuto Matsumoto, Yuya, Koide, Hiroaki Gotoh. “Fingerprint embeddings from molecular structures and descriptions by natural language processing and their evaluation of interpretability and extrapolability”, [Pacifichem 2025](https://pacifichem.org/), 2025.12.17.
+
+• 坪井 一馬, 松元 遊人, 小出雄也, 五東 弘昭. “有機化合物の構造情報および知識情報の埋め込み相互変換に基づく分子生成モデルの開発“,  [第21回言語処理若手シンポジウム(YANS2026)](https://yans.anlp.jp/entry/yans2026), 2026.8.17.
+
+• Kazuma Tsuboi, Yuto Matsumoto, Yuya, Koide, Hiroaki Gotoh. “Development of a Molecular Generative Model via Embedding Transformation between Structural and Knowledge Representations of Organic Compounds”, [CBI学会2026年大会](https://cbi-society.org/taikai/taikai26/index.html), 2026.10.27.
 
 ※ 本記事には「生成AI」を使用して作成された部分が存在します。
