@@ -1,7 +1,7 @@
 ---
-title: "抗酸化物質の構造活性相関研究"
-excerpt: "ポリフェノールのチカラをデータで見える化-AIと計算化学で食品の抗酸化能を未来予測を目指しています-<br/>
-<img src='../images/portfolio/food_informatics_flowchart.png' width='500' height='300'>"
+title: "抗酸化能の解明と活性予測研究"
+excerpt: "実験化学と計算化学、機械学習を用いることにより、食品などの抗酸化能について全体像の解明を目指しています-<br/>
+<img src='images/portfolio/antioxidant.png' width='500' height='300'>"
 collection: portfolio
 published: true
 ---
@@ -23,6 +23,7 @@ published: true
 ### 実験で見つけた傾向を、計算と予測で確かめる
 
 化合物によって働きが異なるとき、計算化学を用いて、分子の形や電子の状態の違いからその理由を考えます。また、実測データと分子構造をもとに、機械学習で未測定の化合物の抗酸化能を予測します。予測をもとに次に測る化合物を選び、その結果から、どのような構造に対して予測が成り立つかを確かめます。
+
 
 ### 食品成分の機能を評価するための根拠をつくる
 
@@ -50,40 +51,58 @@ published: true
 
 <img width="1658" height="1097" alt="image" src="https://github.com/user-attachments/assets/8926a00e-96da-4186-a305-5d30a678d5da" />
 
+## 実績
 
-## 関連論文
+### 関連論文
+
+- [DPPH Measurement for Phenols and Prediction of Antioxidant Activity of Phenolic Compounds in Food](https://doi.org/10.3390/cimb48010012)  
+  *Current Issues in Molecular Biology*, 2026, Vol.41, No.1, pp.12
 
 - [Identification of a novel tetrahydroxynaphthalene derivative by chemical screening with ferroptosis inhibitory activity and promising therapeutic potential](https://www.tandfonline.com/doi/abs/10.1080/10715762.2025.2497033)  
-  *Free Radical Research*, 2025
+  *Free Radical Research*, 2025, Vol.59, Issue.4, pp.321-331
 
 - [Kinetic and thermodynamic evaluation of antioxidant reactions: factors influencing the radical scavenging properties of phenolic compounds in foods](https://scijournals.onlinelibrary.wiley.com/doi/10.1002/jsfa.70080)  
-  *Journal of the Science of Food and Agriculture*, 2025
+  *Journal of the Science of Food and Agriculture*, 2025, Vol.105, Issue.14, pp.8186-8195
 
 - [DPPH Measurements and Structure—Activity Relationship Studies on the Antioxidant Capacity of Phenols](https://www.mdpi.com/2076-3921/13/3/309)  
-  *Antioxidants*, 2024, Vol. 13, No. 3, pp. 309
+  *Antioxidants*, 2024, Vol.13, No.3, pp.309
 
 - [Feature Selection for the Interpretation of Antioxidant Mechanisms in Plant Phenolics](https://www.mdpi.com/1420-3049/28/3/1454)  
-  *Molecules*, 2023, Vol. 28, No. 3, pp. 1454
+  *Molecules*, 2023, Vol.28, No.3, pp.1454
 
 - [Hydrophilic Oxygen Radical Absorbance Capacity Values of Low-Molecular-Weight Phenolic Compounds](https://link.springer.com/article/10.1007/s11224-022-01920-4)  
-  *Structural Chemistry*, 2022
+  *Structural Chemistry*, 2022, Vol.33, pp.1055-1062
 
 - [Prediction and Chemical Interpretation of Singlet-Oxygen-Scavenging Activity](https://pubs.rsc.org/en/content/articlehtml/2022/ra/d1ra08918h)  
-  *RSC Advances*, 2022
+  *RSC Advances*, 2022, Vol.12, pp.4094-4100
 
 - [Singlet-Oxygen-Scavenging Activity of Small Molecule Compounds by Using Machine Learning](https://www.mdpi.com/2076-3921/10/11/1751)  
-  *Antioxidants*, 2021, Vol. 10, No. 11, pp. 1751
+  *Antioxidants*, 2021, Vol.10, No.11, pp.1751
 
-## 学会発表(2025年度)
+### 学会発表
+### 2026年度
+- 日本コンピュータ化学会2026春季年会 (発表番号 : 1O05)
+- 日本分析化学会第75年会 (発表番号 : Y2004)
+- ICPH & ICoFF 2026 (発表番号 : POS-027, POS-099)  
+** Student Award : Thermodynamic and Kinetic Evaluation of Iron Chelation under Neutral Conditions: Application to Coffee-Like Mixtures**
+- 第16回CSJ化学フェスタ (発表番号 : P3-005, P4-052, P5-080)  
+** 優秀ポスター賞 : 中性条件下における鉄キレート特性の熱力学的・速度論的評価法の開発と応用**
+- CBI学会2026年大会 (発表番号 : P02-10, P06-08)
+- 分析イノベーション交流会 (発表番号 : UP-08)
+- 第17回スクリーニング学研究会 (発表番号 : A47)
+- 日本コンピュータ化学会2026秋季年会 (発表番号 : 2P7, 2P10, 2P18)
+  ** ポスター賞 : 計算化学を活用した探究型分子設計学習教材MOLAの開発と教育実践**
+- 第19回日本ポリフェノール学会 (発表番号 : P-14, P-15)  
+** 最優秀若手ポスター賞 : ポリフェノールの新規物性評価法：Fe2+捕捉能とキレート安定性の二軸評価**
 
-- Takafumi Nishii, Chihiro Tada, Kaname Ichizawa, Takujiro Homma, and Hiroaki Gotoh  
-  **Efficient Discovery of Ferroptosis Inhibitors in the Biphenol Space via Synthetic Feasibility Prediction using Positive-Unlabeled Machine Learning**(CBI学会2025年大会)
+<details>
+  <summary>昨年度以前</summary>
 
-- 多田知弘, 加藤琉久, 西井崇文, 本間拓二郎, 五東弘昭  
-  **量子化学計算・実験化学・細胞実験を統合したフェロトーシス阻害剤の探索**(第15回CSJ化学フェスタ)
+#### 2025年度
+- 第15回CSJ化学フェスタ (発表番号 : P2-61, P2-63)
+- CBI学会2025年大会 (発表番号 : P02-08)
 
-- 加藤琉久, 多田知弘, 山内萌衣花, 五東弘昭.  
-  **DPPH測定と機械学習を用いたフェノール類の抗酸化能予測**(第15回CSJ化学フェスタ)
+</details>
 
 ## 研究費
 - 抗酸化性を示す食品成分の解明と網羅的予測([KAKEN 24K08785](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24K08785/))
