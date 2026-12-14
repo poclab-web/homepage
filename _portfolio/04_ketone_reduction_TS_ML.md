@@ -1,160 +1,554 @@
 ---
-title: "ケトン反応選択性の解析と予測"
-description: "実験・計算化学・機械学習を組み合わせ、ケトン反応の選択性予測と決定要因の解析を進めています。"
-excerpt: "実験・計算化学・機械学習を組み合わせ、ケトン反応の選択性予測と決定要因の解析を進めています。<br/>
+title: "反応選択性の解析と予測"
+description: "実験・計算化学・機械学習を組み合わせ、反応の選択性予測と決定要因の解析をしています。​"
+excerpt: "実験・計算化学・機械学習を組み合わせ、反応の選択性予測と決定要因の解析をしています。​<br/>
 <img src='../images/portfolio/QSSR_image.png' width='500' height='300'>"
 collection: portfolio
 published: true
 ---
 
-## プロジェクト概要
-有機化学における反応選択性の理解には、反応の山場である遷移状態（TS構造<a href="#ts-structure"><sup>1</sup></a>）や、その周辺で働く三次元的な電子状態を捉えることが重要です。本研究では、ケトンの求核反応や、不斉還元反応・競争反応などの実験と、計算化学、さらに機械学習を組み合わせることで、反応選択性を予測すると同時に、その決定要因を定量的に解析しています。
+<style>
+.ketone-project {
+  --accent: #0b7285;
+  --tint: #f0f9fa;
+  --outline: #b8dadd;
+  --surface: #ffffff;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+}
+html[data-theme="dark"] .ketone-project {
+  --accent: #8de1eb;
+  --tint: #263e43;
+  --outline: #63898e;
+  --surface: #2e3436;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+.ketone-project h2 {
+  scroll-margin-top: 6rem;
+  margin: 1.5em 0 .75em;
+  padding: .45em .75em;
+  border: 0;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  background: var(--tint);
+}
+.ketone-project h3 { scroll-margin-top: 6rem; }
+.ketone-project .members, .ketone-project .keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4em 1em;
+  margin-bottom: .8em;
+}
+.ketone-project .keywords { gap: .45em; font-size: .8em; }
+.ketone-project .keywords span {
+  padding: .2em .75em;
+  background: var(--tint);
+  border-radius: 1em;
+}
+.ketone-project .topics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+.ketone-project .topics a {
+  display: flex;
+  flex-direction: column;
+  gap: .6em;
+  padding: 1em;
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+  font-size: .9em;
+}
+.ketone-project .topics strong, .ketone-project .topics small {
+  color: var(--accent);
+}
+.ketone-project .topics small { margin-top: auto; }
+.ketone-project .topics a:hover, .ketone-project .topics a:focus-visible {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+@media (max-width: 760px) {
+  .ketone-project .topics { grid-template-columns: 1fr; }
+}
+.ketone-project .term-tip {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0 .1em;
+  margin: 0;
+  font: inherit;
+  color: var(--accent);
+  border-bottom: 1.5px dotted var(--accent);
+  cursor: help;
+  display: inline;
+  text-align: left;
+  line-height: inherit;
+  border-radius: 3px;
+  transition: background-color .15s ease;
+}
+.ketone-project .term-tip:hover,
+.ketone-project .term-tip:focus-visible,
+.ketone-project .term-tip[aria-expanded="true"] {
+  background: var(--tint);
+  outline-offset: 2px;
+}
+.ketone-project .keywords .kw-chip {
+  padding: .2em .75em;
+  background: var(--tint);
+  color: inherit;
+  border: 1px solid transparent;
+  border-radius: 1em;
+  cursor: pointer;
+}
+.ketone-project .keywords .kw-chip::after {
+  content: "ⓘ";
+  margin-left: .3em;
+  color: var(--accent);
+  font-size: .9em;
+}
+.ketone-project .keywords .kw-chip:hover,
+.ketone-project .keywords .kw-chip:focus-visible,
+.ketone-project .keywords .kw-chip[aria-expanded="true"] {
+  border-color: var(--accent);
+}
+.ketone-project .keywords .kw-hint {
+  padding: .2em 0;
+  background: none;
+  opacity: .7;
+}
+.ketone-project .term-popover {
+  position: fixed;
+  z-index: 1000;
+  width: min(380px, calc(100vw - 24px));
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: .95em 1.1em;
+  background: var(--surface);
+  color: inherit;
+  border: 1px solid var(--outline);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  font-size: .88rem;
+  line-height: 1.65;
+}
+.ketone-project .term-popover[hidden],
+.ketone-project .term-backdrop[hidden] {
+  display: none;
+}
+.ketone-project .term-popover-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .75em;
+  margin-bottom: .45em;
+}
+.ketone-project .term-popover-head strong {
+  color: var(--accent);
+  font-size: .95em;
+}
+.ketone-project .term-popover-close {
+  background: none;
+  border: 0;
+  color: inherit;
+  opacity: .7;
+  cursor: pointer;
+  font-size: 1.25em;
+  line-height: 1;
+  padding: 0 .2em;
+}
+.ketone-project .term-popover-close:hover,
+.ketone-project .term-popover-close:focus-visible {
+  opacity: 1;
+}
+.ketone-project .term-popover-body {
+  margin: 0;
+  white-space: pre-line;
+}
+.ketone-project .term-backdrop {
+  display: none;
+}
+@media (max-width: 760px), (hover: none) {
+  .ketone-project .term-backdrop:not([hidden]) {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(0, 0, 0, .42);
+  }
+}
+@media (max-width: 760px) {
+  .ketone-project .term-popover {
+    top: auto !important;
+    left: 0 !important;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 70vh;
+    border-radius: 14px 14px 0 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    padding: 1.1em 1.25em calc(1.25em + env(safe-area-inset-bottom));
+  }
+}
+</style>
 
-<div style="padding: 0.9rem 1rem; margin: 1rem 0 1.3rem; background: #f7fafc; border-left: 4px solid #2b8a3e; color: #494e52;">
-<strong>キーワード</strong>: DFT計算 / 電子状態 / 遷移状態解析 / 反応選択性 / 求核反応 / 不斉還元 / 位置選択性 / 機械学習
+<div class="ketone-project" markdown="1">
+<div class="members" role="group" aria-label="メンバー">
+  <a href="{{ site.baseurl }}/members/sakaguchi-daimon/">坂口 大門</a>
+  <a href="{{ site.baseurl }}/members/ichizawa-kaname/">一澤 要守</a>
+  <span>板倉 茉由</span><span>尾石 智紀</span><span>西 晃介</span>
+</div>
+<div class="keywords" role="group" aria-label="キーワード">
+  <button type="button" class="term-tip kw-chip" data-term="kw-dft" aria-expanded="false">DFT計算</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-electronic" aria-expanded="false">電子状態</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-ts" aria-expanded="false">遷移状態解析</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-selectivity" aria-expanded="false">反応選択性</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-nucleophilic" aria-expanded="false">求核反応</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-asym" aria-expanded="false">不斉還元</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-site" aria-expanded="false">位置選択性</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-facial" aria-expanded="false">面選択性</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-ml" aria-expanded="false">機械学習</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-qssr" aria-expanded="false">QSSR</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-fine" aria-expanded="false">ファインケミカル</button>
+  <button type="button" class="term-tip kw-chip" data-term="kw-green" aria-expanded="false">グリーンケミストリー</button>
+  <span class="kw-hint">ⓘ タップ／ホバーで解説</span>
 </div>
 
-## メンバー
-- [坂口 大門]({{ site.baseurl }}/members/sakaguchi-daimon/)
-- 一澤 要守
-- 板倉 茉由
-- 尾石 智紀
 
-## 研究の流れ
+<h2 id="研究目的">研究目的</h2>
 
-実験・DFT計算・遷移状態解析で反応データを集め、三次元電子状態や相互作用特徴を抽出し、機械学習で選択性を予測・解釈します。
+私たちは、こうした分子の構造と性質の関係を、**化学と情報科学**の両面から解き明かす研究グループです。化学実験や計算化学から得られる情報を活用し、新しい分子や材料の発見・設計を目指しています。
 
-<div style="text-align:center; margin: 1rem 0 1.6rem;">
-  <img src="../../images/portfolio/QSSR_abstruct.png" width="100%" alt="実験と計算を組み合わせたケトン反応選択性研究の概要">
-</div>
+<h2 id="研究テーマ一覧">研究テーマ一覧</h2>
 
-<div style="display:flex; flex-wrap:wrap; gap:12px; margin: 0 0 1.4rem;">
-  <div style="flex:1; min-width:220px; padding:12px 14px; background:#f8fbf8; border:1px solid #d9ece2; border-radius:8px; color:#494e52;">
-    <strong>1. データ取得</strong><br/>
-    競争反応実験、量子化学計算、遷移状態解析から反応性データを収集
-  </div>
-  <div style="flex:1; min-width:220px; padding:12px 14px; background:#fffaf3; border:1px solid #f0e0bc; border-radius:8px; color:#494e52;">
-    <strong>2. 特徴量設計</strong><br/>
-    電子密度、静電ポテンシャル、相互作用領域、三次元電子状態を定量化
-  </div>
-  <div style="flex:1; min-width:220px; padding:12px 14px; background:#f8f6ff; border:1px solid #ddd7ff; border-radius:8px; color:#494e52;">
-    <strong>3. 予測と解釈</strong><br/>
-    面選択性・不斉選択性・位置選択性を予測し、決定要因を解明
-  </div>
-</div>
+<nav class="topics" aria-label="研究テーマの目次">
+  <a href="#theme-1">
+    <strong>01　面選択性</strong>
+    <span>環状ケトンの求核反応では、どちらの面から反応する？</span>
+    <small>詳しく見る →</small>
+  </a>
+  <a href="#theme-2">
+    <strong>02　不斉選択性</strong>
+    <span>ケトンの不斉還元では、R体とS体のどちらができやすい？</span>
+    <small>詳しく見る →</small>
+  </a>
+  <a href="#theme-3">
+    <strong>03　位置・面選択性</strong>
+    <span>ジケトンのどの位置が、どちらの面から還元される？</span>
+    <small>詳しく見る →</small>
+  </a>
+</nav>
 
-## 研究の背景
-有機合成化学において、反応選択性や反応性の制御は重要です。特に、ケトン基 (C=O) に対する求核反応や還元反応は、反応性に富むアルコールを立体選択的に合成する方法として広く利用されています。これまでにも計算や実験、機械学習によるアプローチが試みられてきましたが、基質や反応剤の構造は多様であり、網羅的に選択性を説明することは容易ではありません。我々のグループでは、反応の本質を支配する立体電子状態の評価を軸に、計算化学とデータ駆動的アプローチを融合し、反応選択性の予測と体系的理解を目指しています。
+<h2 id="研究の背景と社会的意義">研究の背景と社会的意義</h2>
 
-## 研究テーマ
-### 1. ケトンの求核反応の面選択性予測
----
+有機合成化学では、分子の「どこ（位置）」に「どちら側（面）」から反応させ、「右手型・左手型（不斉）」をどう作り分けるかが極めて重要です。しかし、分子の電子状態や立体構造のわずかな違いで、反応の進みやすさや生成物の構造は大きく変化します。たとえば、<button type="button" class="term-tip" data-term="cyclic" aria-expanded="false">環状ケトンの反応</button>では置換基を1つ変えただけで反応する面が逆転したり、反応点を2つ持つ<button type="button" class="term-tip" data-term="diketone" aria-expanded="false">ジケトン</button>では位置と面の選択性が複雑に絡み合ったりします。そのため、これまでは熟練者の「経験と勘」による膨大な試行錯誤に頼らざるを得ませんでした。
 
-本研究では、<span style="font-weight:700; color:#0b7285;">分子の電子状態と面選択性<a href="#facial-selectivity"><sup>2</sup></a>の相関</span>を定量的に記述する新しい手法を開発し、323 件の反応に対して <span style="font-weight:700; color:#0b7285;">面選択性を高精度に予測</span> することに成功しました。提案手法は、天然物合成や医薬品化学における立体選択的変換の設計指針としても応用可能であり、実用的な反応設計ツールとしての拡張性を持っています。
+実験や計算化学、機械学習を用いて反応の仕組みを解析する研究も進められてきましたが、多様な反応に対して選択性の決定要因を説明することは容易ではありません。
 
-### 🔬 **研究手法・アプローチ**
+そこで我々のグループでは、面選択性・不斉選択性およびジケトンの位置面選択性を対象に、分子構造と選択性の関係を数式で解き明かす <button type="button" class="term-tip" data-term="qssr" aria-expanded="false">QSSR（定量的立体選択性相関）</button> に取り組んでいます。機械学習に適したデータを収集する実験手法の確立から、量子化学計算で得られる分子の立体的な電子状態を活用した機械学習モデルの構築までを一貫して行い、反応を支配する法則を定量的に可視化します。
 
-研究手法は、Salem-Klopman 式<a href="#salem-klopman"><sup>3</sup></a> に基づく反応性理論を出発点として、求核攻撃点における立体電子的要因を定量化することで特徴づけられます。理論的扱いが難しい寄与については経験的パラメータを導入し、それらをデータ駆動的に最適化することで、従来は困難だった複雑な選択性要因を体系的に理解する枠組みを構築しています。この結果、電子状態に根ざした反応選択性の予測精度が向上し、幅広い反応系に適用できる方法論として確立されています。
+![実験と計算を組み合わせたケトン反応選択性研究の概要](../../images/portfolio/QSSR_abstruct.png)
 
-![nucleophilic addition abstract](../../images/portfolio/nucleophilic_addition_abstruct.png)
+実験・量子化学計算・機械学習を統合したこの解析は、効率的な反応設計や新たな化学反応の開発につながります。医薬品・香料などの分野では、狙った異性体だけをピンポイントに合成する設計指針として<button type="button" class="term-tip" data-term="pharma" aria-expanded="false">医薬品開発・ファインケミカルの推進</button>に貢献します。また、経験頼みの実験を「戦略的な反応設計」に置き換えることで無駄な試行錯誤や副生成物（廃棄物）を減らし、<button type="button" class="term-tip" data-term="green" aria-expanded="false">省資源化とグリーンケミストリー</button>にもつながります。
 
-### 2. ケトンの不斉還元反応の選択性解析
----
+<h2 id="研究テーマ">研究テーマ</h2>
 
-この研究では、3 種類の触媒を対象にケトンの不斉還元反応を幅広く収集し、それぞれの反応で R 体と S 体のどちらが優先的に生成するかという選択性を整理しました。
+### 1. 環状ケトンの求核反応の面選択性
+{: #theme-1}
 
-### 🔬 **研究手法・アプローチ**
+環状ケトンのどちらの面で反応が起こりやすいかを予測し、その違いを分子の立体・電子状態から説明しました。狙った立体構造を得るための反応設計につながる研究です。
 
-反応前のケトン分子 300 種類について電子密度<a href="#electron-density"><sup>4</sup></a>や静電ポテンシャル<a href="#esp"><sup>5</sup></a>を計算し、分子の電子的性質を詳細に把握しました。これらの電子構造情報を基盤に、<span style="font-weight:700; color:#0b7285;">三次元電子状態</span>をそのまま扱える CoMFA<a href="#comfa"><sup>6</sup></a> を用い、構造と選択性の関係を学習させました。このプロセスによって構築したモデルは、300 件のケトン反応について生成物の向き (R 体 / S 体) の違いを高い精度で予測できるようになりました。さらに、反応途中の構造である遷移状態を DFT<a href="#dft"><sup>7</sup></a> 計算により求め、その中で働く弱い相互作用を NCI plot<a href="#nci"><sup>8</sup></a> や SAPT<a href="#sapt"><sup>9</sup></a> 法で解析しました。これにより、<span style="font-weight:700; color:#0b7285;">不斉選択性の起源</span>を分子レベルで理解する基盤が得られました。
+[原著論文 — *Journal of Chemical Information and Modeling*（2024）](https://doi.org/10.1021/acs.jcim.4c00101)
 
-<div style="text-align:center; margin: 1rem 0 1.2rem;">
-  <img src="../../images/portfolio/cbs_acetophenone.gif" width="58%" alt="不斉還元反応における遷移状態構造の例">
-</div>
+### 2. ケトンの不斉還元におけるエナンチオ選択性
+{: #theme-2}
 
-![asymmetric reduction analysis abstract](../../images/portfolio/shimono_abstruct.png)
+ケトンの不斉還元で、どちらの鏡像異性体が優先して生じるかを左右する要因を調べました。目的の立体配置を持つアルコールを得るための触媒選びに役立つ知見です。
 
-### 3. 競争反応実験を用いた反応性の収集
----
+[原著論文 — *The Journal of Physical Chemistry A*（2025）](https://doi.org/10.1021/acs.jpca.5c03510)
 
-この研究では、競争反応を利用してケトン還元反応の選択性を定量的に評価する実験手法を開発し、そのデータをもとに機械学習を用いてジケトン分子の位置選択性<a href="#regioselectivity"><sup>10</sup></a>と面選択性の両方を予測することを目指しています。複数の反応経路が同一条件下で競合する状況を観測することで、個々の基質の反応性を直接的かつ体系的に取得できる点が特徴です。
+### 3. ケトン還元の位置・面選択性
+{: #theme-3}
 
-### 🔬 **研究手法・アプローチ**
+複数の反応部位を持つジケトンについて、どのケトン基が、どちらの面から優先して還元されるかを予測しました。分子内の狙った位置と立体配置を選び分けるための指針につながります。
 
-実験面では、同一の反応条件下で二種類の基質を同時に反応させる競争反応法を用いて、ケトンの還元反応における相対的な反応速度の情報を取得しています。この手法は、絶対反応速度を測定するよりも簡便で再現性が高く、複数の基質の反応性を体系的に比較できる利点があります。
+[原著論文 — *JACS Au*（2026）](https://doi.org/10.1021/jacsau.6c01269)
 
-計算化学の側面では、まず実験で用いた基質の構造を量子化学計算によって最安定構造へ最適化し、その構造を基盤として分子特性を抽出しています。これには電荷分布、振動特性、三次元的な電子状態などが含まれ、これらは反応性を理解する上で重要な情報として扱われています。
+<h2 id="学会発表受賞">学会発表・受賞</h2>
 
-機械学習のプロセスでは、実験から得られた反応速度と計算化学によって得られた分子記述子を組み合わせたデータセットを用いて予測モデルを構築しています。このモデルによって反応速度を予測し、その結果をもとにジケトンにおける還元の位置選択性と面選択性を予測するという体系的なアプローチを実現しています。
+<details markdown="1">
+<summary>2026年度（発表8件）</summary>
 
-![competitive reaction abstract](../../images/portfolio/competitive_reaction_abstruct.png)
+- 2026年11月11日: 坂口 大門, 川崎 太勢, 板倉 茉由, 多田 知弘, 五東 弘昭. 「競争反応の実験データと立体電子状態インフォマティクスを用いたケトン還元の位置・面選択性予測」. [第49回ケモインフォマティクス討論会](https://sites.google.com/view/chemoinfo2026/プログラム), 奈良県コンベンションセンター, 2O08.
+- 2026年10月22日: 板倉 茉由, 川崎 太勢, 尾石 智紀, 坂口 大門, 五東 弘昭. 「データ駆動型解析によるケトン還元反応に内在する物理有機化学的原理の抽出」. [第16回CSJ化学フェスタ2026](https://festa.csj.jp/2026/program/index.html), タワーホール船堀, P8-005. 板倉 茉由さんが**優秀ポスター発表賞**を受賞.
+- 2026年10月20日: 坂口 大門, 川崎 太勢, 板倉 茉由, 多田 知弘, 五東 弘昭. 「反応速度のデータ化と立体電子状態インフォマティクスによるケトン還元の位置・面選択性予測」. [第16回CSJ化学フェスタ2026](https://festa.csj.jp/2026/program/index.html), タワーホール船堀, P1-001. 坂口 大門さんが**優秀ポスター発表賞**を受賞.
+- 2026年10月20日: 一澤 要守, 西井 崇文, 下野 真輝, 坂口 大門, 五東 弘昭. 「立体・電子状態に基づくケトン不斉還元反応の比較」. [第16回CSJ化学フェスタ2026](https://festa.csj.jp/2026/program/index.html), タワーホール船堀, P1-043.
+- 2026年9月11日: 坂口 大門, 川崎 太勢, 板倉 茉由, 多田 知弘, 五東 弘昭. 「反応速度のデータ化と立体電子状態インフォマティクスによるケトン還元の位置・面選択性予測」. [第36回基礎有機化学討論会](https://chem.s.kanazawa-u.ac.jp/coord/event/poc36/), 金沢市文化ホール.
+- 2026年6月4日: 坂口 大門, 下野 真輝, 五東 弘昭. 「遷移状態の非共有結合相互作用場のデータ駆動解析による反応選択性の予測と解釈」. [日本コンピュータ化学会2026年春季年会](https://www.sccj.net/events/nenkai/2026sp/program.html), 東京科学大学, 1P05. 坂口 大門さんが[**優秀ポスター賞**を受賞](https://www.sccj.net/aboutus/award/).
+- 2026年6月4日: 板倉 茉由, 川崎 太勢, 尾石 智紀, 坂口 大門, 五東 弘昭. 「データ駆動解析によるケトン還元反応に内在する物理有機化学的原理の抽出」. [日本コンピュータ化学会2026年春季年会](https://www.sccj.net/events/nenkai/2026sp/program.html), 東京科学大学, 1O06.
+- 2026年5月16日: 板倉 茉由, 川崎 太勢, 尾石 智紀, 坂口 大門, 五東 弘昭. 「データ駆動型解析によるケトン還元反応に内在する物理有機化学的原理の抽出」. 第90回有機合成化学協会関東支部シンポジウム（横浜シンポジウム）, 慶應義塾大学矢上キャンパス, C26.
 
----
+</details>
 
-### 🔍 **学術的・産業的意義**
-反応の本質を支配する立体電子状態の評価を軸として、遷移状態解析とデータ駆動的アプローチを融合することで、さまざまな基質や反応剤に対する反応選択性の網羅的理解が可能になります。これは、新規反応条件の設計、触媒開発、合成経路の効率化に資する基盤技術です。
+<details markdown="1">
+<summary>2025年度（発表4件）</summary>
 
-## 学会発表・受賞
-
-### 2025年度
+- 2026年2月18日: D. Sakaguchi, M. Shimono, H. Gotoh. Fusion of transition state analysis and data-driven approach for stereoselectivity prediction in asymmetric ketone reduction. [Gaussian Workshop](https://www.hulinks.co.jp/2025/12/16/gaussian-workshop/), 東京科学大学.
 - 2025年12月: D. Sakaguchi, M. Shimono, H. Gotoh. Fusion of transition state analysis and data-driven approach for stereoselectivity prediction in asymmetric ketone reduction. Pacifichem, Hawaii.
+- 2025年11月19日: D. Sakaguchi, M. Shimono, H. Gotoh. Analysis of Asymmetric Reduction of Ketones Using Three-Dimensional Electronic States. 第9回ケモインフォマティクス秋の学校, 奈良春日野国際フォーラム, P-8.
 - 2025年10月: 板倉 茉由さんが [第15回CSJ化学フェスタ2025で「優秀ポスター発表賞」を受賞](https://www.ynu.ac.jp/hus/engk2/34505/detail.html). 受賞発表タイトル: 「競争反応の実験データを活用したケトンの還元選択性の予測」.
 
-### 2024年度
+</details>
+
+<details markdown="1">
+<summary>2024年度（発表4件）</summary>
+
 - 2024年12月: 坂口 大門さんが [第47回ケモインフォマティクス討論会で優秀講演賞を受賞](https://www.ynu.ac.jp/hus/engk2/32847/detail.html).
-- 2024.12.17-18: 坂口 大門, 下野 真輝, 五東 弘昭. ケトンの不斉還元反応に関する関連研究を [第47回ケモインフォマティクス討論会](https://sites.google.com/view/chemoinfo2024/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0?authuser=0) で発表. 金沢.
+- 2024年12月18日: 坂口 大門, 下野 真輝, 五東 弘昭. 「電子状態を評価する分子場解析法を用いたケトンの不斉還元反応のエナンチオ選択性の予測と解釈」. [第47回ケモインフォマティクス討論会](https://sites.google.com/view/chemoinfo2024/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0?authuser=0), 金沢商工会議所, O19.
+- 2024年10月24日: 川崎 太勢, 坂口 大門, 多田 知弘, 伴 尚哉, 五東 弘昭. 「競争反応を用いたケトンの還元選択性の網羅的な定量実験法の開発」. 第14回CSJ化学フェスタ, タワーホール船堀, P9-009.
+- 2024年10月22日: 下野 真輝, 坂口 大門, 五東 弘昭. 「分子場解析法によるケトンの不斉水素化反応の面選択性の予測と解釈」. 第14回CSJ化学フェスタ, タワーホール船堀, P1-016.
 - 2024.10.20: 坂口 大門, 五東 弘昭. 立体電子状態を評価する機械学習モデルによるケトンの求核反応の面選択性の予測と解釈. [日本コンピュータ化学会2024年秋季年会](https://touche-np.org/sccj), 室蘭, 1O07.
+- 2024年9月12日: 坂口 大門, 五東 弘昭. 「立体電子状態を評価する機械学習モデルによるケトンの求核反応の面選択性の予測と解釈」. 第34回基礎有機化学討論会, 札幌コンベンションセンター, 2A02.
+- 2024年9月12日: 下野 真輝, 坂口 大門, 五東 弘昭. 「分子場解析法によるケトンの不斉水素化反応の面選択性の予測と解釈」. 第34回基礎有機化学討論会, 札幌コンベンションセンター, 2P149.
 
-## 関連リンク
-- [横浜国立大学プレスリリース: 分子の電子状態の解析による化学反応選択性の予測モデルの開発](https://www.ynu.ac.jp/hus/koho/31704/detail.html)
-- [ケムステ: 機械学習と計算化学を融合したデータ駆動的な反応選択性の解明](https://www.chem-station.com/blog/2024/04/nack.html)
+</details>
 
-## 関連論文
-- Sakaguchi, D.; Kawasaki, T.; Itakura, M.; Tada, C.; Gotoh, H. "Competition Experiment-Based Kinetic Analysis of Ketone Reductions and Data-Driven Prediction of Regioselectivity." (2025) preparing.
+<details markdown="1">
+<summary>2023年度（発表3件）</summary>
+
+- 2023年11月30日: D. Sakaguchi, H. Gotoh. Explanation and prediction of nucleophilic reaction’s facial selectivity of cyclic ketones by calculating steric and orbital factor. 第8回ケモインフォマティクス秋の学校, 奈良春日野国際フォーラム, P-6.
+- 2023年10月18日: 坂口 大門, 下野 真輝, 五東 弘昭（発表者: 下野 真輝）. 「分子場解析法を用いた立体因子の定量と可視化によるケトンの還元面選択性の予測と解釈」. CSJ化学フェスタ, タワーホール船堀, P5-002.
+- 2023年10月17日: 坂口 大門, 五東 弘昭. 「剛体球原子モデルを用いた立体因子の定量によるケトンの還元面選択性の予測と解釈」. CSJ化学フェスタ, タワーホール船堀, P1-002.
+
+</details>
+
+<details markdown="1">
+<summary>2022年度（発表2件）</summary>
+
+- 2022年11月18日: 坂口 大門, 五東 弘昭. 「三次元モデルによる立体障害の定量化・ケトンの還元選択性の予測と反応機構の解明」. 第45回ケモインフォマティクス討論会, 九州大学筑紫キャンパス, 1A-06.
+- 2022年10月18日: 坂口 大門, 五東 弘昭. 「幾何学計算による立体障害の定量化・ケトンの還元選択性の予測と反応機構の解明」. CSJ化学フェスタ, タワーホール船堀, P2-003.
+
+</details>
+
+<details markdown="1">
+<summary>2021年度（発表1件）</summary>
+
+- 2021年10月19日: 坂口 大門, 五東 弘昭. 「立体障害の定量化によるケトンの還元の立体選択性の予測」. CSJ化学フェスタ, オンライン, P1-006.
+
+</details>
+
+<h2 id="関連論文">関連論文</h2>
+- [**Sakaguchi**, D.](https://scholar.google.com/citations?user=vYnG95MAAAAJ&hl=en&oi=sra); Kawasaki, T.; Itakura, M.; [Tada, C.](https://scholar.google.com/citations?user=u-XfXNMAAAAJ&hl=en&oi=sra); [Gotoh, H.](https://scholar.google.com/citations?user=R-J5YZsAAAAJ&hl=en&oi=sra). "[Competition-Derived Relative Reactivity and 3D Electronic-State Analysis of Site- and Facial Selectivity in NaBH₄/MeOH Ketone Reductions](https://doi.org/10.1021/jacsau.6c01269)." *JACS Au* 6.9 (2026), 5465–5477.
 - Sakaguchi, D.; Shimono, M.; Gotoh, H. "[Analysis of Asymmetric Reduction of Ketones Using Three-Dimensional Electronic States.](https://doi.org/10.1021/acs.jpca.5c03510)" The Journal of Physical Chemistry A 129.39 (2025): 8945-8958.
 - 坂口 大門, 五東 弘昭. "[立体電子状態の定量評価による求核反応の面選択性の起源の解明.](https://doi.org/10.2477/jccj.2024-0043)" Journal of Computer Chemistry, Japan 24.1 (2025): A18-A24.
 - Sakaguchi, D.; Gotoh, H. "[Using Three-Dimensional Information to Predict and Interpret the Facial Selectivities of Nucleophilic Additions to Cyclic Ketones.](https://doi.org/10.1021/acs.jcim.4c00101)" Journal of Chemical Information and Modeling 64.8 (2024): 3213-3221.
 - Sakaguchi, D.; Gotoh, H. "[Quantification of Steric Hindrance by Geometric Calculation, Prediction of the Reductive Selectivity of Ketones, and Clarification of Reaction Mechanism.](https://doi.org/10.21203/rs.3.rs-1715167/v1)" (2022).
 
 ---
-## 用語集
-**<span id="ts-structure">1. TS構造</span>**：
-分子は反応するとき、結合の長さや結合角を変化させながら反応します。その過程では分子のエネルギーが一度上昇し、生成物へ向かう途中で極大値をとります。このエネルギー極大点に対応する瞬間の構造を TS 構造といいます。
 
-**<span id="facial-selectivity">2. 面選択性</span>**：
-炭素などが環状につながり、その環にケトン基が結合している分子を還元した場合、ヒドロキシ基が環に対して上側に結合する場合と下側に結合する場合の 2 パターンが生じます。このようにアルコールの立体がさまざまな要因から決定される現象を面選択性といいます。
+<div class="term-backdrop" id="ketone-term-backdrop" hidden></div>
+<div class="term-popover" id="ketone-term-popover" role="dialog" aria-modal="false" aria-labelledby="ketone-term-title" hidden>
+  <div class="term-popover-head">
+    <strong id="ketone-term-title"></strong>
+    <button type="button" class="term-popover-close" aria-label="閉じる">×</button>
+  </div>
+  <p class="term-popover-body" id="ketone-term-body"></p>
+</div>
+</div>
 
-**<span id="salem-klopman">3. Salem-Klopman 式</span>**：
-求核剤と基質の相互作用を、軌道相互作用や静電相互作用などの観点から整理して反応性を議論するための考え方です。どの部位が反応しやすいか、どの方向から反応が進みやすいかを理解する際の基礎になります。
+<script>
+(() => {
+  const TERMS = {
+    cyclic: {
+      title: 'なぜ定量的な解析が必要か（環状ケトン）',
+      body: 'たとえば、環状ケトン（シクロヘキサノン誘導体など）の還元や付加反応では、反応点から離れた位置の置換基を「かさ高い基」や「電子求引基」に1つ変えるだけで、試薬が分子の表側と裏側のどちらから反応するか（面選択性）が大きく変わり、優先する立体構造が逆転する場合があります。'
+    },
+    diketone: {
+      title: '複数の反応点を持つジケトンの難しさ',
+      body: '反応点を2つ持つジケトンでは、「2つのカルボニル基のどちらが優先して反応するか（位置選択性）」と「表裏のどちらから反応するか（面選択性）」が同時に影響し合います。分子の形（立体障害）と電気の偏り（電子的効果）が複合的に作用するため、「かさ高いからこちら側が塞がるはずだ」といった定性的な直感だけでは結果を予測しきれないケースが少なくありません。'
+    },
+    qssr: {
+      title: 'QSSR（定量的立体選択性相関）による戦略的設計',
+      body: 'QSSRによって分子構造と選択性の関係を数式で表し、構造因子を数値化して「どの要因がどの程度、選択性に寄与しているか」を定量的に把握・体系化することで、初めて経験則に依存しない戦略的な反応設計が可能になります。合成化学における試行錯誤のコストを下げ、効率的で環境負荷の低い分子設計・製造プロセスの確立を目指しています。'
+    },
+    pharma: {
+      title: '医薬品・香料における立体構造と工程削減',
+      body: '医薬品、農薬、香料などのファインケミカル分野では、分子のわずかな立体構造の違いが機能や安全性を大きく左右します（たとえば香料分子のカルボンは、右手型と左手型でスペアミントとキャラウェイという異なる香りとして知覚され、医薬品でも片方のみが薬効を示しもう片方が効果を持たない、あるいは副作用を引き起こす例があります）。\nまた、近年の創薬ターゲットの多くは複数の官能基を含む複雑な構造を持つため、性質の似た反応点から狙った1か所・1方向だけを選択的に変換できれば、保護・脱保護といった余分な工程を省き、新薬候補化合物の合成や探索を大幅に効率化できます。'
+    },
+    green: {
+      title: '省資源化とグリーンケミストリー',
+      body: '従来の試行錯誤型のアプローチでは、目的の立体異性体を得るために多数の反応条件を検証する必要があり、多量の試薬・有機溶媒・エネルギーが消費されてきました。また、選択性が低い反応では目的外の異性体が副生成物（廃棄物）として生じ、その分離・精製にも多くのコストと環境負荷がかかります。\nQSSRを用いて実験前に高い選択性を示す基質や反応条件を絞り込めれば、不要な実験回数と廃棄物の発生を根本から削減でき、省資源化と環境負荷の低減を両立するグリーンケミストリーに直接貢献できます。'
+    },
+    'kw-dft': {
+      title: 'DFT計算',
+      body: '密度汎関数理論（Density Functional Theory）に基づく量子化学計算です。電子の密度から分子のエネルギーや安定な構造、電子の分布を求められ、実験だけでは見えない分子の性質を調べるのに使います。'
+    },
+    'kw-electronic': {
+      title: '電子状態',
+      body: '分子の中で電子がどのように分布し、どのエネルギー準位（分子軌道）を占めているかという状態です。反応のしやすさや、試薬が分子のどこを攻撃しやすいかを左右します。'
+    },
+    'kw-ts': {
+      title: '遷移状態解析',
+      body: '反応の途中で最もエネルギーが高くなる瞬間の構造（遷移状態）を計算で求め、その構造やエネルギーを比較する解析です。どの生成物ができやすいかを分子レベルで説明できます。'
+    },
+    'kw-selectivity': {
+      title: '反応選択性',
+      body: '複数の生成物ができうる反応で、特定の生成物がどれだけ優先してできるかを表す性質です。位置選択性・面選択性・不斉選択性（エナンチオ選択性）などがあります。'
+    },
+    'kw-nucleophilic': {
+      title: '求核反応',
+      body: '電子が豊富な試薬（求核剤）が、電子の不足した原子を攻撃して新しい結合をつくる反応です。ケトンの炭素原子へのヒドリド（H⁻）や有機金属試薬の付加が代表例です。'
+    },
+    'kw-asym': {
+      title: '不斉還元',
+      body: 'ケトンなどを還元するときに、鏡像関係にある2つの生成物（右手型・左手型）のうち一方を優先してつくる反応です。医薬品などの合成で重要な手法です。'
+    },
+    'kw-site': {
+      title: '位置選択性',
+      body: '分子内に反応できる場所が複数あるとき、どの位置で優先して反応が起こるかという性質です。2つのカルボニル基を持つジケトンでは、どちらが先に還元されるかが問題になります。'
+    },
+    'kw-facial': {
+      title: '面選択性',
+      body: '平面的な反応部位（カルボニル基など）に対して、試薬が表側と裏側のどちらから近づいて反応するかという性質です。反応する面によって生成物の立体構造が変わります。'
+    },
+    'kw-ml': {
+      title: '機械学習',
+      body: 'データから規則性をコンピュータに学習させ、未知の対象を予測する手法です。本研究では、分子の立体構造や電子状態の情報から反応選択性を予測し、その決定要因を解釈するために用いています。'
+    },
+    'kw-qssr': {
+      title: 'QSSR（定量的立体選択性相関）',
+      body: 'Quantitative Structure–Selectivity Relationship の略です。分子構造の特徴を数値化し、反応選択性との関係を数式やモデルで表すことで、選択性の予測や決定要因の解明に役立てます。'
+    },
+    'kw-fine': {
+      title: 'ファインケミカル',
+      body: '医薬品・農薬・香料・電子材料など、高い純度や特定の機能が求められ、少量・多品種で製造される高付加価値な化学製品です。'
+    },
+    'kw-green': {
+      title: 'グリーンケミストリー',
+      body: '有害な物質や廃棄物の発生を設計段階から減らし、資源やエネルギーを効率よく使うことをめざす化学の考え方です。「持続可能な化学」とも呼ばれます。'
+    }
+  };
 
-**<span id="electron-density">4. 電子密度</span>**：
-分子内の各位置にどれだけ電子が存在しやすいかを表す量です。反応しやすい部位や相互作用の起こりやすさを議論する際の基礎になります。
+  const popover = document.getElementById('ketone-term-popover');
+  const backdrop = document.getElementById('ketone-term-backdrop');
+  const titleEl = document.getElementById('ketone-term-title');
+  const bodyEl = document.getElementById('ketone-term-body');
+  const closeBtn = popover?.querySelector('.term-popover-close');
+  const triggers = Array.from(document.querySelectorAll('.ketone-project .term-tip'));
+  if (!popover || !backdrop || !titleEl || !bodyEl || !triggers.length) return;
 
-**<span id="esp">5. 静電ポテンシャル</span>**：
-分子のまわりの電荷分布に由来するポテンシャルで、分子がほかの分子とどのような静電的相互作用を示すかを可視化・定量化するのに用いられます。
+  const canHover = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const isNarrow = window.matchMedia('(max-width: 760px)');
+  let activeBtn = null;
+  let pinned = false;
+  let closeTimer = null;
 
-**<span id="comfa">6. CoMFA</span>**：
-Comparative Molecular Field Analysis の略称です。分子の周囲に広がる立体場や静電場を三次元グリッド上で表現し、構造と活性・選択性の関係を解析する手法です。
+  const clearTimer = () => {
+    if (closeTimer) {
+      clearTimeout(closeTimer);
+      closeTimer = null;
+    }
+  };
 
-**<span id="dft">7. DFT</span>**：
-Density Functional Theory（密度汎関数理論）の略称です。電子密度を基本量として分子の電子状態を求める量子化学計算手法で、反応経路や遷移状態の解析によく用いられます。
+  const positionPopover = (btn) => {
+    if (isNarrow.matches) {
+      popover.style.top = '';
+      popover.style.left = '';
+      return;
+    }
+    const pad = 12;
+    const gap = 8;
+    const rect = btn.getBoundingClientRect();
+    const popRect = popover.getBoundingClientRect();
+    let left = rect.left;
+    if (left + popRect.width > window.innerWidth - pad) {
+      left = window.innerWidth - popRect.width - pad;
+    }
+    left = Math.max(pad, left);
 
-**<span id="nci">8. NCI plot</span>**：
-Non-Covalent Interaction plot の略称です。電子密度とその勾配を用いて、分子内外で働く弱い相互作用を可視化する手法です。
+    let top = rect.bottom + gap;
+    if (top + popRect.height > window.innerHeight - pad && rect.top - gap - popRect.height >= pad) {
+      top = rect.top - popRect.height - gap;
+    } else if (top + popRect.height > window.innerHeight - pad) {
+      top = Math.max(pad, window.innerHeight - popRect.height - pad);
+    }
+    popover.style.left = `${left}px`;
+    popover.style.top = `${top}px`;
+  };
 
-**<span id="sapt">9. SAPT</span>**：
-Symmetry-Adapted Perturbation Theory の略称です。分子間相互作用エネルギーを静電相互作用、分散力、交換反発などの成分に分けて解析する理論です。
+  const closeTip = () => {
+    clearTimer();
+    popover.hidden = true;
+    backdrop.hidden = true;
+    if (activeBtn) {
+      activeBtn.setAttribute('aria-expanded', 'false');
+      activeBtn = null;
+    }
+    pinned = false;
+  };
 
-**<span id="regioselectivity">10. 位置選択性</span>**：
-ケトン基が複数ある分子では、それぞれのケトン基の周辺環境によって還元されやすさが異なります。このようにどのケトン基が還元されるかが決まる現象を位置選択性といいます。
+  const openTip = (btn, lock = false) => {
+    const data = TERMS[btn.dataset.term];
+    if (!data) return;
+    clearTimer();
+    if (activeBtn && activeBtn !== btn) {
+      activeBtn.setAttribute('aria-expanded', 'false');
+    }
+    activeBtn = btn;
+    pinned = lock;
+    titleEl.textContent = data.title;
+    bodyEl.textContent = data.body;
+    btn.setAttribute('aria-expanded', 'true');
+    popover.hidden = false;
+    backdrop.hidden = !(isNarrow.matches || !canHover.matches);
+    positionPopover(btn);
+  };
 
-**11. 量子化学計算**：
-原子や分子の電子状態をシュレーディンガー方程式をもとに数値的に求める方法です。原子は原子核と電子から構成され、その特性は主に電子の状態によって決まります。電子は非常に小さいため、運動方程式 mα = F のような古典力学では運動を記述できませんが、量子力学の基本方程式であるシュレーディンガー方程式を近似することで数値的な表現が可能になります。([参考リンク](https://www.jstage.jst.go.jp/article/oubutsu/86/8/86_720/_pdf/-char/en))
+  const scheduleClose = () => {
+    if (pinned || !canHover.matches || isNarrow.matches) return;
+    clearTimer();
+    closeTimer = setTimeout(closeTip, 140);
+  };
 
-**12. 構造最適化**：
-分子の最も安定な、すなわち最も存在確率の高い立体構造を求めることです。
+  triggers.forEach((btn) => {
+    btn.addEventListener('mouseenter', () => {
+      if (canHover.matches && !isNarrow.matches && !pinned) {
+        openTip(btn, false);
+      }
+    });
+    btn.addEventListener('mouseleave', scheduleClose);
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (activeBtn === btn && pinned && !popover.hidden) {
+        closeTip();
+      } else {
+        openTip(btn, true);
+      }
+    });
+  });
 
-**13. 機械学習**：
-入力したデータのパターンや規則性をコンピュータが学習することです。定期テスト対策のために過去問を解き、テストの傾向をつかもうとすることに近いイメージです。
+  popover.addEventListener('mouseenter', clearTimer);
+  popover.addEventListener('mouseleave', scheduleClose);
+  closeBtn?.addEventListener('click', closeTip);
+  backdrop.addEventListener('click', closeTip);
 
-**14. モデル**：
-正しい予測結果を得るために、データをどのように判断するかを仕組み化したものです。学習した結果をもとに作成されます。過去問を解いたあと、教科書のどのあたりを重点的に勉強すれば点数が取れそうか、逆にどこには勉強時間を割くべきでないか、といった指針を立てるイメージです。
+  document.addEventListener('click', (e) => {
+    if (!popover.hidden && !popover.contains(e.target) && !e.target.closest('.term-tip')) {
+      closeTip();
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !popover.hidden) closeTip();
+  });
+  window.addEventListener('resize', () => {
+    if (!popover.hidden && activeBtn) {
+      backdrop.hidden = !(isNarrow.matches || !canHover.matches);
+      positionPopover(activeBtn);
+    }
+  });
+})();
+</script>
+
