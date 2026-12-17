@@ -29,7 +29,7 @@ author_profile: true
 | 2026/11/10（火） | [袖山 慶太郎](https://samurai.nims.go.jp/profiles/sodeyama_keitaro?locale=ja) | 物質・材料研究機構 | 化学データサイエンス | 分子シミュレーションとデータ科学を活用したバーチャル材料探索 |
 | 2026/11/16（月） | [永田 賢二](https://samurai.nims.go.jp/profiles/nagata_kenji?locale=ja) | 物質・材料研究機構 | 化学データサイエンス | データ駆動的アプローチを活用した化学材料開発 |
 | 2026/12/04（金） | [中田 彩子](https://samurai.nims.go.jp/profiles/nakata_ayako?locale=ja) | 物質・材料研究機構 | 化学データサイエンス | [第一原理計算と機械学習によるナノ材料シミュレーション](https://zenn.dev/poclab_techblog/articles/chemical-data-science-lecture-nakata) |
-| 2026/12/15（火） | [山本 明保](https://web.tuat.ac.jp/~yamamoto/) | 東京農工大学 | 化学データサイエンス | 超伝導材料へのプロセスインフォマティクス応用 |
+| 2026/12/15（火） | [山本 明保](https://web.tuat.ac.jp/~yamamoto/) | 東京農工大学 | 化学データサイエンス | [超伝導材料へのプロセスインフォマティクス応用](https://zenn.dev/poclab_techblog/articles/chemical-data-science-lecture-yamamoto) |
 
 ## 2025年度（令和7年度）
 
